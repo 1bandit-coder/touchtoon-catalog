@@ -2,7 +2,7 @@
   "schema": 1,
   "app": "터치툰",
   "slogan": "구경꾼에서 주인공으로",
-  "updatedAt": "2026-12-23T18:34:36+09:00",
+  "updatedAt": "2026-12-28T19:11:19+09:00",
   "banner": {
     "workId": "neon-01",
     "eyebrow": "움직이는 터치툰 체험하기",
@@ -393,6 +393,96 @@
                   "h": 1152,
                   "alt": "따뜻하게 마주 보는 두 사람",
                   "quote": "그녀의 부드러운 머릿결 위에,\n다정한 손이 있어."
+                }
+              ]
+            }
+          ],
+          "genre": "romance"
+        },
+        {
+          "id": "red-umbrella-01",
+          "title": "빨간 우산",
+          "author": "뮤즈 · 터치툰 1호",
+          "badges": [
+            "터치 인터랙션",
+            "단편",
+            "AI 음악"
+          ],
+          "synopsis": "비 오는 한옥 골목, 상자 안에서 떨고 있는 주황 아기 고양이. 노란 우비 소녀가 닫힌 빨간 우산을 톡 눌러 활짝 펴 주자, 젖은 골목에 무지개가 걸리고 햇살이 내려온다.",
+          "cover": {
+            "from": "#F6CF6B",
+            "to": "#C9503A",
+            "accent": "#FFE08A",
+            "pattern": "rain",
+            "glyph": "☂️",
+            "image": "demo/red_umbrella/cover.webp"
+          },
+          "episodes": [
+            {
+              "id": "red-umbrella-01-ep1",
+              "no": 1,
+              "title": "빨간 우산",
+              "kind": "animated",
+              "sub": "세로형 5컷 · 우산 터치 1번 (탁!) · AI BGM",
+              "tag": "터치",
+              "palette": [
+                "#5a3a1e",
+                "#ffd44d",
+                "#d94b3a"
+              ],
+              "bgm": "demo/red_umbrella/bgm.mp3",
+              "bgmVolume": 0.4,
+              "scenes": [
+                {
+                  "t": "image",
+                  "src": "demo/red_umbrella/cut1.webp",
+                  "w": 1260,
+                  "h": 1260,
+                  "alt": "비 내리는 한옥 골목, 상자 안에서 떨고 있는 주황 아기 고양이와 빨간 우산을 든 노란 우비 소녀",
+                  "caption": "“어? 상자 안에서 누가 떨고 있어.” 후두둑… 후두둑…",
+                  "sfx": "demo/red_umbrella/sfx_rain.mp3"
+                },
+                {
+                  "t": "image",
+                  "src": "demo/red_umbrella/cut2_start.webp",
+                  "over": "demo/red_umbrella/cut2_end.webp",
+                  "w": 1260,
+                  "h": 1260,
+                  "fx": "umbrella-tap",
+                  "handle": {
+                    "x": 59.0,
+                    "y": 57.5,
+                    "r": 12,
+                    "word": "탁!"
+                  },
+                  "done": "“짜잔! 이제 안 젖어.” 촤악!",
+                  "sfx": "demo/red_umbrella/sfx_umbrella_open.mp3",
+                  "alt": "닫힌 빨간 우산을 쥔 노란 우비 소녀가 떨고 있는 아기 고양이 앞에 쪼그려 앉아 있다",
+                  "caption": "“괜찮아? 비가 너무 차갑지…” 오들오들"
+                },
+                {
+                  "t": "image",
+                  "src": "demo/red_umbrella/cut3.webp",
+                  "w": 1260,
+                  "h": 1260,
+                  "alt": "빨간 우산을 쓰고 아기 고양이를 안은 채 물웅덩이의 종이배 곁을 걸어가는 노란 우비 소녀",
+                  "caption": "“종이배보다 우리가 더 빠르지?” 첨벙첨벙"
+                },
+                {
+                  "t": "image",
+                  "src": "demo/red_umbrella/cut4.webp",
+                  "w": 1260,
+                  "h": 1260,
+                  "alt": "무지개가 걸린 골목, 어깨에 아기 고양이를 올리고 접힌 빨간 우산을 든 소녀",
+                  "caption": "“봐, 비가 무지개를 데려왔어.” 반짝"
+                },
+                {
+                  "t": "image",
+                  "src": "demo/red_umbrella/cut5.webp",
+                  "w": 1260,
+                  "h": 1260,
+                  "alt": "햇살 든 꽃 핀 골목에서 아기 고양이를 안고 손을 흔드는 노란 우비 소녀",
+                  "caption": "“다음 비 오는 날에도, 우리 같이 가자.” 야옹!"
                 }
               ]
             }

@@ -14,7 +14,7 @@
 
 ## 지금 들어 있는 것
 
-- **5개 장르 · 22편** — 장르: `액션 · 판타지` · `로맨스 · 드라마` · `미스터리 · 스릴러` · `일상 · 개그` · `SF · 단편 실험작`
+- **5개 장르 · 23편** — 장르: `액션 · 판타지` · `로맨스 · 드라마` · `미스터리 · 스릴러` · `일상 · 개그` · `SF · 단편 실험작`
 - 대표작 **《동백꽃》**(`camellia-01`, 로맨스 · 드라마 맨 앞) — 세로형 2:3(832×1248) 6컷 · 의성어 핸들 3단
   - 2컷 `툭!` (`camellia-poke`, x 60.3 · y 58.4)
   - 4컷 `퍼덕!` (`camellia-flap`, x 50.0 · y 37.0)
@@ -22,6 +22,7 @@
   - 원화는 `https://lh3.googleusercontent.com/d/<ID>=w1280` 주소를 씁니다(Drive 공개 파일 직링크).
 - **《네온 루프탑》**(`neon-01`) — 4컷 인터랙티브 원화(`neon-dash` · `neon-wire` · `neon-zip` · `neon-land`) + BGM(`demo/neon/bgm.mp3`) + 효과음 4종
 - **《그녀의 부드러운 머릿결》**(`rom-hair-01`) — 순정만화 4컷 · 2컷 `슥`(`hair-stroke`) 핸들
+- **《빨간 우산》**(`red-umbrella-01`, 로맨스 · 드라마) — 세로형 5컷(1260×1260) · 2컷 `탁!`(`umbrella-tap`, x 59.0 · y 57.5 · r 12) 우산 터치(시작 `cut2_start.webp` → `over` `cut2_end.webp`) + AI BGM(`demo/red_umbrella/bgm.mp3`) + 우산 펴기 효과음(`sfx_umbrella_open.mp3`) + 빗소리(`sfx_rain.mp3`)
 - 나머지 19편 — 데모·모션 패널·원고 슬롯(`placeholder`)
 
 ## 구조 (schema 1)
@@ -75,7 +76,7 @@
 | 항목 | 값 |
 | --- | --- |
 | `t` | `title` · `image` · `motion` · `speech` · `preview` · `video` |
-| `fx` | `touch` · `hair-stroke` · `neon-dash` · `neon-wire` · `neon-zip` · `neon-land` · `camellia-poke` · `camellia-flap` · `camellia-tumble` |
+| `fx` | `touch` · `hair-stroke` · `neon-dash` · `neon-wire` · `neon-zip` · `neon-land` · `camellia-poke` · `camellia-flap` · `camellia-tumble` · `umbrella-tap` |
 | `handle` | `{ "x": 0~100, "y": 0~100, "word": "툭!", "r": 8 }` — `x`·`y` 는 컷 그림 기준 백분율, `r` 은 터치 반경(그림 폭 기준 %, 없으면 8) |
 | `done` | 핸들을 다 만졌을 때 보여 줄 한 줄 안내 (선택) |
 | `alt` | 그림 설명(접근성) (선택) |
@@ -86,8 +87,10 @@
 | --- | --- |
 | `neon-dash` · `neon-wire` · `neon-zip` · `neon-land` | `demo/neon/sfx_rev.mp3` · `sfx_cling.mp3` · `sfx_zip.mp3` · `sfx_thud.mp3` |
 | `camellia-poke` · `camellia-flap` · `camellia-tumble` | `demo/camellia/sfx_poke.mp3` · `sfx_flap.mp3` · `sfx_tumble.mp3` |
+| `umbrella-tap` | `demo/red_umbrella/sfx_umbrella_open.mp3` (장면 `sfx` 로 직접 지정) |
 
 장면에 `sfx` 주소(`sfx_*.mp3`)를 직접 넣으면 그 파일을 그대로 씁니다.
+《빨간 우산》 1컷에는 잔잔한 빗소리 루프 `demo/red_umbrella/sfx_rain.mp3`(8초)를 `sfx`로 넣어 두었습니다.
 
 ## 고치는 방법 — `터툰 관리자` 앱
 
