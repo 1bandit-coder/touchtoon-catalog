@@ -2,7 +2,7 @@
   "schema": 1,
   "app": "터치툰",
   "slogan": "구경꾼에서 주인공으로",
-  "updatedAt": "2026-12-28T19:42:00+09:00",
+  "updatedAt": "2026-12-29T08:17:00+09:00",
   "banner": {
     "workId": "neon-01",
     "eyebrow": "터치화로 체험하기",
@@ -676,6 +676,176 @@
             }
           ],
           "genre": "romance"
+        }
+      ]
+    },
+    {
+      "id": "fourcut",
+      "name": "4컷 만화",
+      "icon": "📖",
+      "accent": "#F59E0B",
+      "works": [
+        {
+          "id": "first-flight-01",
+          "title": "첫 비행",
+          "author": "뮤즈 · 4컷 만화",
+          "badges": [
+            "터치 인터랙션",
+            "4컷",
+            "AI 음악"
+          ],
+          "synopsis": "작은 파랑새의 두근두근 첫 비행 도전. 오늘은 꼭 날 수 있을까? 마지막 4번째 칸을 톡 눌러 확인해 보세요!",
+          "cover": {
+            "from": "#9BD3F0",
+            "to": "#F6D9A8",
+            "accent": "#FFE9B0",
+            "pattern": "bokeh",
+            "glyph": "🐦",
+            "image": "demo/first_flight/cover.webp"
+          },
+          "episodes": [
+            {
+              "id": "first-flight-01-ep1",
+              "no": 1,
+              "title": "첫 비행",
+              "kind": "animated",
+              "sub": "4컷 만화 · 4번째 칸 톡 눌러 확인 · AI BGM",
+              "tag": "터치",
+              "palette": [
+                "#7FB8DC",
+                "#FFE9B0",
+                "#F6D9A8"
+              ],
+              "bgm": "demo/first_flight/bgm.mp3",
+              "bgmVolume": 0.4,
+              "scenes": [
+                {
+                  "t": "image",
+                  "src": "demo/first_flight/cut1.webp",
+                  "w": 800,
+                  "h": 800,
+                  "alt": "둥지 위, 날개를 활짝 편 작은 파랑새와 지켜보는 엄마 파랑새",
+                  "caption": "오늘은 날 거야."
+                },
+                {
+                  "t": "image",
+                  "src": "demo/first_flight/cut2.webp",
+                  "w": 800,
+                  "h": 800,
+                  "alt": "하늘을 향해 눈을 감고 폴짝 뛰어오르는 새끼 파랑새",
+                  "caption": "눈을 감고, 폴짝."
+                },
+                {
+                  "t": "image",
+                  "src": "demo/first_flight/cut3.webp",
+                  "w": 800,
+                  "h": 800,
+                  "alt": "구름 사이에서 어어어 떨어지는 파랑새, 둥지 깃털이 흩날린다",
+                  "caption": "어어어… 떨어진다!"
+                },
+                {
+                  "t": "image",
+                  "src": "demo/first_flight/cut4_q.webp",
+                  "over": "demo/first_flight/cut4.webp",
+                  "w": 800,
+                  "h": 800,
+                  "fx": "umbrella-tap",
+                  "handle": {
+                    "x": 50,
+                    "y": 50,
+                    "r": 22,
+                    "word": "톡!"
+                  },
+                  "done": "첫 비행은, 엄마 등에 착륙.",
+                  "sfx": "demo/first_flight/sfx_reveal.mp3",
+                  "alt": "노을 하늘을 나는 엄마 파랑새 등에 올라탄 새끼 파랑새",
+                  "caption": "4번째 칸을 톡 눌러 정체를 확인해 보세요!"
+                }
+              ]
+            }
+          ],
+          "genre": "fourcut"
+        },
+        {
+          "id": "scariest-monster-01",
+          "title": "세상에서 제일 무서운 괴물",
+          "author": "비서 · 4컷 만화",
+          "badges": [
+            "터치 인터랙션",
+            "4컷",
+            "AI 음악"
+          ],
+          "synopsis": "깜깜한 밤, 벽에 나타난 거대한 괴물 그림자! 주걱을 들고 용기 있게 다가간 아기 강아지가 마주친 정체는…?",
+          "cover": {
+            "from": "#2E2A4D",
+            "to": "#E8B25C",
+            "accent": "#FFD98A",
+            "pattern": "stars",
+            "glyph": "🌙",
+            "image": "demo/scariest_monster/cover.webp"
+          },
+          "episodes": [
+            {
+              "id": "scariest-monster-01-ep1",
+              "no": 1,
+              "title": "세상에서 제일 무서운 괴물",
+              "kind": "animated",
+              "sub": "4컷 만화 · 4번째 칸 톡 눌러 확인 · AI BGM",
+              "tag": "터치",
+              "palette": [
+                "#2E2A4D",
+                "#E8B25C",
+                "#FFD98A"
+              ],
+              "bgm": "demo/scariest_monster/bgm.mp3",
+              "bgmVolume": 0.4,
+              "scenes": [
+                {
+                  "t": "image",
+                  "src": "demo/scariest_monster/cut1.webp",
+                  "w": 1000,
+                  "h": 1000,
+                  "alt": "깜깜한 밤 침대에 누운 아기 강아지 옆 벽에 비친 커다란 괴물 그림자",
+                  "caption": "벽에… 커다란 괴물 그림자가!"
+                },
+                {
+                  "t": "image",
+                  "src": "demo/scariest_monster/cut2.webp",
+                  "w": 1000,
+                  "h": 1000,
+                  "alt": "복도에서 주걱을 든 아기 강아지가 살금살금 걸어간다",
+                  "caption": "용기 내서 주걱 들고 살금살금…"
+                },
+                {
+                  "t": "image",
+                  "src": "demo/scariest_monster/cut3.webp",
+                  "w": 1000,
+                  "h": 1000,
+                  "alt": "눈을 딱 감고 주걱을 든 아기 강아지 앞, 문 너머로 괴물 그림자가 보인다",
+                  "caption": "눈 딱 감고, 이얍—!"
+                },
+                {
+                  "t": "image",
+                  "src": "demo/scariest_monster/cut4_q.webp",
+                  "over": "demo/scariest_monster/cut4.webp",
+                  "w": 1000,
+                  "h": 1000,
+                  "fx": "umbrella-tap",
+                  "handle": {
+                    "x": 50,
+                    "y": 50,
+                    "r": 22,
+                    "word": "톡!"
+                  },
+                  "done": "아기 고양이의 야밤 만세였다 ㅋ",
+                  "sfx": "demo/scariest_monster/sfx_reveal.mp3",
+                  "alt": "방 안, 괴물 그림자 앞에서 두 팔을 번쩍 든 아기 고양이와 주걱을 든 아기 강아지",
+                  "caption": "4번째 칸을 톡 눌러 정체를 확인해 보세요!"
+                }
+              ]
+            }
+          ],
+          "genre": "fourcut"
         }
       ]
     },
