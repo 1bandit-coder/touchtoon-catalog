@@ -2,27 +2,27 @@
   "schema": 1,
   "app": "터치툰",
   "slogan": "구경꾼에서 주인공으로",
-  "updatedAt": "2026-12-29T08:17:00+09:00",
+  "updatedAt": "2026-12-29T08:26:04+09:00",
   "banner": {
-    "workId": "neon-01",
-    "eyebrow": "터치화로 체험하기",
-    "title": "네온 루프탑",
-    "subtitle": "차 앞을 가로질러 급브레이크로 멈추는 오토바이, 옥상에서 줄을 걸어 찌이익—! 활강 끝에 탁! 착지하는 네온 눈빛 — 눌러서 체험해 보세요",
+    "workId": "first-flight-01",
+    "eyebrow": "📖 4컷 만화 · 터치화로 체험하기",
+    "title": "첫 비행",
+    "subtitle": "작은 파랑새의 두근두근 첫 비행 도전 — 마지막 네 번째 칸을 톡 눌러 확인해 보세요",
     "cta": "1화 바로 보기"
   },
   "banners": [
     {
-      "workId": "camellia-01",
-      "eyebrow": "터치툰 대표작 · 고전 명작",
-      "title": "동백꽃",
-      "subtitle": "강원도 산골 노란 동백꽃 아래, 찐 감자 툭! · 수탉 퍼덕! · 동백꽃밭 와락! — 의성어를 눌러 보세요",
+      "workId": "first-flight-01",
+      "eyebrow": "📖 4컷 만화 · 터치화로 체험하기",
+      "title": "첫 비행",
+      "subtitle": "작은 파랑새의 두근두근 첫 비행 도전 — 마지막 네 번째 칸을 톡 눌러 확인해 보세요",
       "cta": "1화 바로 보기"
     },
     {
-      "workId": "neon-01",
-      "eyebrow": "터치화로 체험하기",
-      "title": "네온 루프탑",
-      "subtitle": "차 앞을 가로질러 급브레이크로 멈추는 오토바이, 옥상에서 줄을 걸어 찌이익—! 활강 끝에 탁! 착지하는 네온 눈빛 — 눌러서 체험해 보세요",
+      "workId": "scariest-monster-01",
+      "eyebrow": "📖 4컷 만화 · 터치 인터랙션",
+      "title": "세상에서 제일 무서운 괴물",
+      "subtitle": "깜깜한 밤, 벽에 나타난 거대한 그림자! 주걱 든 아기 강아지가 마주친 정체는…? — 네 번째 칸을 톡 눌러 보세요",
       "cta": "1화 바로 보기"
     },
     {
@@ -42,112 +42,181 @@
   ],
   "genres": [
     {
+      "id": "fourcut",
+      "name": "4컷 만화",
+      "icon": "📖",
+      "accent": "#F59E0B",
+      "works": [
+        {
+          "id": "first-flight-01",
+          "title": "첫 비행",
+          "author": "뮤즈 · 4컷 만화",
+          "badges": [
+            "터치 인터랙션",
+            "4컷",
+            "AI 음악"
+          ],
+          "synopsis": "작은 파랑새의 두근두근 첫 비행 도전. 오늘은 꼭 날 수 있을까? 마지막 4번째 칸을 톡 눌러 확인해 보세요!",
+          "cover": {
+            "from": "#9BD3F0",
+            "to": "#F6D9A8",
+            "accent": "#FFE9B0",
+            "pattern": "bokeh",
+            "glyph": "🐦",
+            "image": "demo/first_flight/cover.webp"
+          },
+          "episodes": [
+            {
+              "id": "first-flight-01-ep1",
+              "no": 1,
+              "title": "첫 비행",
+              "kind": "animated",
+              "sub": "4컷 만화 · 4번째 칸 톡 눌러 확인 · AI BGM",
+              "tag": "터치",
+              "palette": [
+                "#7FB8DC",
+                "#FFE9B0",
+                "#F6D9A8"
+              ],
+              "bgm": "demo/first_flight/bgm.mp3",
+              "bgmVolume": 0.4,
+              "scenes": [
+                {
+                  "t": "image",
+                  "src": "demo/first_flight/cut1.webp",
+                  "w": 800,
+                  "h": 800,
+                  "alt": "둥지 위, 날개를 활짝 편 작은 파랑새와 지켜보는 엄마 파랑새",
+                  "caption": "오늘은 날 거야."
+                },
+                {
+                  "t": "image",
+                  "src": "demo/first_flight/cut2.webp",
+                  "w": 800,
+                  "h": 800,
+                  "alt": "하늘을 향해 눈을 감고 폴짝 뛰어오르는 새끼 파랑새",
+                  "caption": "눈을 감고, 폴짝."
+                },
+                {
+                  "t": "image",
+                  "src": "demo/first_flight/cut3.webp",
+                  "w": 800,
+                  "h": 800,
+                  "alt": "구름 사이에서 어어어 떨어지는 파랑새, 둥지 깃털이 흩날린다",
+                  "caption": "어어어… 떨어진다!"
+                },
+                {
+                  "t": "image",
+                  "src": "demo/first_flight/cut4_q.webp",
+                  "over": "demo/first_flight/cut4.webp",
+                  "w": 800,
+                  "h": 800,
+                  "fx": "umbrella-tap",
+                  "handle": {
+                    "x": 50,
+                    "y": 50,
+                    "r": 22,
+                    "word": "톡!"
+                  },
+                  "done": "첫 비행은, 엄마 등에 착륙.",
+                  "sfx": "demo/first_flight/sfx_reveal.mp3",
+                  "alt": "노을 하늘을 나는 엄마 파랑새 등에 올라탄 새끼 파랑새",
+                  "caption": "4번째 칸을 톡 눌러 정체를 확인해 보세요!"
+                }
+              ]
+            }
+          ],
+          "genre": "fourcut"
+        },
+        {
+          "id": "scariest-monster-01",
+          "title": "세상에서 제일 무서운 괴물",
+          "author": "비서 · 4컷 만화",
+          "badges": [
+            "터치 인터랙션",
+            "4컷",
+            "AI 음악"
+          ],
+          "synopsis": "깜깜한 밤, 벽에 나타난 거대한 괴물 그림자! 주걱을 들고 용기 있게 다가간 아기 강아지가 마주친 정체는…?",
+          "cover": {
+            "from": "#2E2A4D",
+            "to": "#E8B25C",
+            "accent": "#FFD98A",
+            "pattern": "stars",
+            "glyph": "🌙",
+            "image": "demo/scariest_monster/cover.webp"
+          },
+          "episodes": [
+            {
+              "id": "scariest-monster-01-ep1",
+              "no": 1,
+              "title": "세상에서 제일 무서운 괴물",
+              "kind": "animated",
+              "sub": "4컷 만화 · 4번째 칸 톡 눌러 확인 · AI BGM",
+              "tag": "터치",
+              "palette": [
+                "#2E2A4D",
+                "#E8B25C",
+                "#FFD98A"
+              ],
+              "bgm": "demo/scariest_monster/bgm.mp3",
+              "bgmVolume": 0.4,
+              "scenes": [
+                {
+                  "t": "image",
+                  "src": "demo/scariest_monster/cut1.webp",
+                  "w": 1000,
+                  "h": 1000,
+                  "alt": "깜깜한 밤 침대에 누운 아기 강아지 옆 벽에 비친 커다란 괴물 그림자",
+                  "caption": "벽에… 커다란 괴물 그림자가!"
+                },
+                {
+                  "t": "image",
+                  "src": "demo/scariest_monster/cut2.webp",
+                  "w": 1000,
+                  "h": 1000,
+                  "alt": "복도에서 주걱을 든 아기 강아지가 살금살금 걸어간다",
+                  "caption": "용기 내서 주걱 들고 살금살금…"
+                },
+                {
+                  "t": "image",
+                  "src": "demo/scariest_monster/cut3.webp",
+                  "w": 1000,
+                  "h": 1000,
+                  "alt": "눈을 딱 감고 주걱을 든 아기 강아지 앞, 문 너머로 괴물 그림자가 보인다",
+                  "caption": "눈 딱 감고, 이얍—!"
+                },
+                {
+                  "t": "image",
+                  "src": "demo/scariest_monster/cut4_q.webp",
+                  "over": "demo/scariest_monster/cut4.webp",
+                  "w": 1000,
+                  "h": 1000,
+                  "fx": "umbrella-tap",
+                  "handle": {
+                    "x": 50,
+                    "y": 50,
+                    "r": 22,
+                    "word": "톡!"
+                  },
+                  "done": "아기 고양이의 야밤 만세였다 ㅋ",
+                  "sfx": "demo/scariest_monster/sfx_reveal.mp3",
+                  "alt": "방 안, 괴물 그림자 앞에서 두 팔을 번쩍 든 아기 고양이와 주걱을 든 아기 강아지",
+                  "caption": "4번째 칸을 톡 눌러 정체를 확인해 보세요!"
+                }
+              ]
+            }
+          ],
+          "genre": "fourcut"
+        }
+      ]
+    },
+    {
       "id": "action",
       "name": "액션 · 판타지",
       "icon": "⚔️",
       "accent": "#FF453A",
       "works": [
-        {
-          "id": "neon-01",
-          "title": "네온 루프탑",
-          "author": "시연작 샘플",
-          "badges": [
-            "애니 적용",
-            "연재중"
-          ],
-          "synopsis": "빗줄기 가로지르는 네온 골목, 검은 추격차의 엔진 굉음이 밤을 찢는다. 10초 뒤 도시의 전력이 꺼지기 전, 히어로는 폭우가 휘몰아치는 고층 옥상 너머 단 하나의 와이어로 탈출을 건다.",
-          "cover": {
-            "from": "#12082a",
-            "to": "#ff2e88",
-            "accent": "#ff2e88",
-            "pattern": "rain",
-            "glyph": "🌆",
-            "image": "demo/neon/p1.jpg"
-          },
-          "episodes": [
-            {
-              "id": "neon-01-ep1",
-              "no": 1,
-              "title": "10초의 탈출",
-              "kind": "animated",
-              "sub": "인터랙티브 원화 4컷 · BGM",
-              "motion": "rain-neon",
-              "palette": [
-                "#0b1020",
-                "#5ad1ff",
-                "#ff2e88"
-              ],
-              "bgm": "demo/neon/bgm.mp3",
-              "bgmVolume": 0.4,
-              "scenes": [
-                {
-                  "t": "title",
-                  "eyebrow": "1화 · 네온 루프탑",
-                  "title": "10초의 탈출",
-                  "note": "인터랙티브 원화 4컷 · BGM"
-                },
-                {
-                  "t": "image",
-                  "src": "demo/neon/p1_clean_bg.jpg",
-                  "hero": "demo/neon/p1_hero_bike.webp",
-                  "w": 1280,
-                  "h": 720,
-                  "fx": "neon-dash",
-                  "alt": "폭발하는 네온 골목 추격전",
-                  "caption": "콰아앙—! 빗줄기 가로지르는 네온 골목, 검은 추격차 앞을 가로질러 오토바이가 골목에 급브레이크로 멈춰 선다."
-                },
-                {
-                  "t": "image",
-                  "src": "demo/neon/p2.jpg",
-                  "w": 1280,
-                  "h": 720,
-                  "fx": "neon-wire",
-                  "alt": "폭우가 휘몰아치는 고층 옥상, 10초의 카운트다운",
-                  "caption": "쉬이익—! 폭우가 휘몰아치는 고층 옥상, 번개가 밤하늘을 가르고 마지막 10초가 시작된다. 손에 쥔 와이어를 건너편 난간에 걸어라!"
-                },
-                {
-                  "t": "image",
-                  "src": "demo/neon/cut3_zip.webp",
-                  "w": 1280,
-                  "h": 720,
-                  "fx": "neon-zip",
-                  "alt": "네온 도시 빌딩 사이를 쇠줄에 매달려 활강하는 히어로",
-                  "caption": "찌이익—! 도르래가 쇠줄을 타고 주황·시안 스파크를 튀기며 빌딩 사이를 가로지른다."
-                },
-                {
-                  "t": "image",
-                  "src": "demo/neon/cut4_land.webp",
-                  "w": 1280,
-                  "h": 720,
-                  "fx": "neon-land",
-                  "alt": "젖은 옥상 콘크리트에 착지해 어둠 속에서 눈빛을 번쩍이는 히어로",
-                  "caption": "탁! 젖은 콘크리트에 내려앉은 순간, 어둠을 꿰뚫는 시안빛 눈빛이 번쩍인다."
-                },
-                {
-                  "t": "preview",
-                  "src": "demo/neon/cut5_next.webp",
-                  "w": 1280,
-                  "h": 720,
-                  "alt": "비 내리는 보안실 문 앞, 붉은 카드 리더기 불빛과 문 너머의 그림자",
-                  "label": "다음 화 · 닫힌 문 너머의 그림자"
-                }
-              ]
-            },
-            {
-              "id": "neon-01-ep2",
-              "no": 2,
-              "title": "어둠 속의 추격자",
-              "kind": "placeholder"
-            },
-            {
-              "id": "neon-01-ep3",
-              "no": 3,
-              "title": "새벽의 와이어",
-              "kind": "placeholder"
-            }
-          ],
-          "genre": "action"
-        },
         {
           "id": "act-02",
           "title": "화룡 소환사",
@@ -243,103 +312,6 @@
       "icon": "💌",
       "accent": "#FF375F",
       "works": [
-        {
-          "id": "camellia-01",
-          "title": "동백꽃",
-          "author": "김유정 (원작 · 1936 · Public Domain)",
-          "badges": [
-            "터치 인터랙션",
-            "단편",
-            "고전 명작"
-          ],
-          "synopsis": "강원도 산골, 노란 동백꽃이 하늘거리는 봄날. 삐친 소녀 점순이와 뚱한 소년 '나'. 찐 감자 한 알, 두 수탉의 싸움, 그리고 꽃잎처럼 쏟아지는 풋풋한 순정.",
-          "cover": {
-            "from": "#F6D77A",
-            "to": "#7A9A55",
-            "accent": "#FFD44D",
-            "pattern": "bokeh",
-            "glyph": "🌼",
-            "image": "https://lh3.googleusercontent.com/d/1zldHE7TOUcuSWnw7loL028I-PY6FJHv6=w1280"
-          },
-          "episodes": [
-            {
-              "id": "camellia-01-ep1",
-              "no": 1,
-              "title": "동백꽃",
-              "kind": "animated",
-              "sub": "세로형 6컷 · 의성어 3단 핸들 (툭! · 퍼덕! · 와락!)",
-              "tag": "터치",
-              "palette": [
-                "#5a3a1e",
-                "#ffd44d",
-                "#8fae55"
-              ],
-              "scenes": [
-                {
-                  "t": "image",
-                  "src": "https://lh3.googleusercontent.com/d/1zldHE7TOUcuSWnw7loL028I-PY6FJHv6=w1280",
-                  "w": 832,
-                  "h": 1248,
-                  "alt": "노란 생강나무 동백꽃이 핀 강원도 산골 길, 서로 뚱한 표정의 소년과 소녀"
-                },
-                {
-                  "t": "image",
-                  "src": "https://lh3.googleusercontent.com/d/1MFUP28sG-t4WAs7LpiybSxc4gGH3W-0z=w1280",
-                  "w": 832,
-                  "h": 1248,
-                  "alt": "소녀가 찐 감자 알을 내미는 실제 손 바로 위에 멈춘 툭! 핸들",
-                  "fx": "camellia-poke",
-                  "handle": {
-                    "x": 60.3,
-                    "y": 58.4,
-                    "word": "툭!"
-                  }
-                },
-                {
-                  "t": "image",
-                  "src": "https://lh3.googleusercontent.com/d/1u1guvr1f5P1M_DEFUncUHCw9XiBLNLE1=w1280",
-                  "w": 832,
-                  "h": 1248,
-                  "alt": "화난 소년과 소녀 사이, 마주 노려보는 수탉 두 마리"
-                },
-                {
-                  "t": "image",
-                  "src": "https://lh3.googleusercontent.com/d/1JnK3dg1ikbvsxtfwBs35kindXL9uszhl=w1280",
-                  "w": 832,
-                  "h": 1248,
-                  "alt": "뒤엉켜 날개 터는 두 수탉의 한가운데 퍼덕! 핸들",
-                  "fx": "camellia-flap",
-                  "handle": {
-                    "x": 50.0,
-                    "y": 37.0,
-                    "word": "퍼덕!"
-                  }
-                },
-                {
-                  "t": "image",
-                  "src": "https://lh3.googleusercontent.com/d/1-Uq9xJVlMkW-4qQiPGZt_nced_1fWmKM=w1280",
-                  "w": 832,
-                  "h": 1248,
-                  "alt": "노란 동백꽃 수풀 위로 넘어져 포개진 두 사람, 꽃잎이 가장 짙게 쌓인 손 부근의 와락! 핸들",
-                  "fx": "camellia-tumble",
-                  "handle": {
-                    "x": 51.0,
-                    "y": 81.0,
-                    "word": "와락!"
-                  }
-                },
-                {
-                  "t": "image",
-                  "src": "https://lh3.googleusercontent.com/d/1F6WvSJQZp3jD56tjQh-5LfHqBMpeHGeS=w1280",
-                  "w": 832,
-                  "h": 1248,
-                  "alt": "노란 동백꽃 잎이 하늘거리는 산골 봄하늘과 조용한 원작 크레딧"
-                }
-              ]
-            }
-          ],
-          "genre": "romance"
-        },
         {
           "id": "red-umbrella-01",
           "title": "빨간 우산",
@@ -676,176 +648,6 @@
             }
           ],
           "genre": "romance"
-        }
-      ]
-    },
-    {
-      "id": "fourcut",
-      "name": "4컷 만화",
-      "icon": "📖",
-      "accent": "#F59E0B",
-      "works": [
-        {
-          "id": "first-flight-01",
-          "title": "첫 비행",
-          "author": "뮤즈 · 4컷 만화",
-          "badges": [
-            "터치 인터랙션",
-            "4컷",
-            "AI 음악"
-          ],
-          "synopsis": "작은 파랑새의 두근두근 첫 비행 도전. 오늘은 꼭 날 수 있을까? 마지막 4번째 칸을 톡 눌러 확인해 보세요!",
-          "cover": {
-            "from": "#9BD3F0",
-            "to": "#F6D9A8",
-            "accent": "#FFE9B0",
-            "pattern": "bokeh",
-            "glyph": "🐦",
-            "image": "demo/first_flight/cover.webp"
-          },
-          "episodes": [
-            {
-              "id": "first-flight-01-ep1",
-              "no": 1,
-              "title": "첫 비행",
-              "kind": "animated",
-              "sub": "4컷 만화 · 4번째 칸 톡 눌러 확인 · AI BGM",
-              "tag": "터치",
-              "palette": [
-                "#7FB8DC",
-                "#FFE9B0",
-                "#F6D9A8"
-              ],
-              "bgm": "demo/first_flight/bgm.mp3",
-              "bgmVolume": 0.4,
-              "scenes": [
-                {
-                  "t": "image",
-                  "src": "demo/first_flight/cut1.webp",
-                  "w": 800,
-                  "h": 800,
-                  "alt": "둥지 위, 날개를 활짝 편 작은 파랑새와 지켜보는 엄마 파랑새",
-                  "caption": "오늘은 날 거야."
-                },
-                {
-                  "t": "image",
-                  "src": "demo/first_flight/cut2.webp",
-                  "w": 800,
-                  "h": 800,
-                  "alt": "하늘을 향해 눈을 감고 폴짝 뛰어오르는 새끼 파랑새",
-                  "caption": "눈을 감고, 폴짝."
-                },
-                {
-                  "t": "image",
-                  "src": "demo/first_flight/cut3.webp",
-                  "w": 800,
-                  "h": 800,
-                  "alt": "구름 사이에서 어어어 떨어지는 파랑새, 둥지 깃털이 흩날린다",
-                  "caption": "어어어… 떨어진다!"
-                },
-                {
-                  "t": "image",
-                  "src": "demo/first_flight/cut4_q.webp",
-                  "over": "demo/first_flight/cut4.webp",
-                  "w": 800,
-                  "h": 800,
-                  "fx": "umbrella-tap",
-                  "handle": {
-                    "x": 50,
-                    "y": 50,
-                    "r": 22,
-                    "word": "톡!"
-                  },
-                  "done": "첫 비행은, 엄마 등에 착륙.",
-                  "sfx": "demo/first_flight/sfx_reveal.mp3",
-                  "alt": "노을 하늘을 나는 엄마 파랑새 등에 올라탄 새끼 파랑새",
-                  "caption": "4번째 칸을 톡 눌러 정체를 확인해 보세요!"
-                }
-              ]
-            }
-          ],
-          "genre": "fourcut"
-        },
-        {
-          "id": "scariest-monster-01",
-          "title": "세상에서 제일 무서운 괴물",
-          "author": "비서 · 4컷 만화",
-          "badges": [
-            "터치 인터랙션",
-            "4컷",
-            "AI 음악"
-          ],
-          "synopsis": "깜깜한 밤, 벽에 나타난 거대한 괴물 그림자! 주걱을 들고 용기 있게 다가간 아기 강아지가 마주친 정체는…?",
-          "cover": {
-            "from": "#2E2A4D",
-            "to": "#E8B25C",
-            "accent": "#FFD98A",
-            "pattern": "stars",
-            "glyph": "🌙",
-            "image": "demo/scariest_monster/cover.webp"
-          },
-          "episodes": [
-            {
-              "id": "scariest-monster-01-ep1",
-              "no": 1,
-              "title": "세상에서 제일 무서운 괴물",
-              "kind": "animated",
-              "sub": "4컷 만화 · 4번째 칸 톡 눌러 확인 · AI BGM",
-              "tag": "터치",
-              "palette": [
-                "#2E2A4D",
-                "#E8B25C",
-                "#FFD98A"
-              ],
-              "bgm": "demo/scariest_monster/bgm.mp3",
-              "bgmVolume": 0.4,
-              "scenes": [
-                {
-                  "t": "image",
-                  "src": "demo/scariest_monster/cut1.webp",
-                  "w": 1000,
-                  "h": 1000,
-                  "alt": "깜깜한 밤 침대에 누운 아기 강아지 옆 벽에 비친 커다란 괴물 그림자",
-                  "caption": "벽에… 커다란 괴물 그림자가!"
-                },
-                {
-                  "t": "image",
-                  "src": "demo/scariest_monster/cut2.webp",
-                  "w": 1000,
-                  "h": 1000,
-                  "alt": "복도에서 주걱을 든 아기 강아지가 살금살금 걸어간다",
-                  "caption": "용기 내서 주걱 들고 살금살금…"
-                },
-                {
-                  "t": "image",
-                  "src": "demo/scariest_monster/cut3.webp",
-                  "w": 1000,
-                  "h": 1000,
-                  "alt": "눈을 딱 감고 주걱을 든 아기 강아지 앞, 문 너머로 괴물 그림자가 보인다",
-                  "caption": "눈 딱 감고, 이얍—!"
-                },
-                {
-                  "t": "image",
-                  "src": "demo/scariest_monster/cut4_q.webp",
-                  "over": "demo/scariest_monster/cut4.webp",
-                  "w": 1000,
-                  "h": 1000,
-                  "fx": "umbrella-tap",
-                  "handle": {
-                    "x": 50,
-                    "y": 50,
-                    "r": 22,
-                    "word": "톡!"
-                  },
-                  "done": "아기 고양이의 야밤 만세였다 ㅋ",
-                  "sfx": "demo/scariest_monster/sfx_reveal.mp3",
-                  "alt": "방 안, 괴물 그림자 앞에서 두 팔을 번쩍 든 아기 고양이와 주걱을 든 아기 강아지",
-                  "caption": "4번째 칸을 톡 눌러 정체를 확인해 보세요!"
-                }
-              ]
-            }
-          ],
-          "genre": "fourcut"
         }
       ]
     },

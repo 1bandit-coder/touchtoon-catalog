@@ -14,18 +14,19 @@
 
 ## 지금 들어 있는 것
 
-- **6개 장르 · 25편** — 장르: `액션 · 판타지` · `로맨스 · 드라마` · `4컷 만화` · `미스터리 · 스릴러` · `일상 · 개그` · `SF · 단편 실험작`
-- 대표작 **《동백꽃》**(`camellia-01`, 로맨스 · 드라마 맨 앞) — 세로형 2:3(832×1248) 6컷 · 의성어 핸들 3단
-  - 2컷 `툭!` (`camellia-poke`, x 60.3 · y 58.4)
-  - 4컷 `퍼덕!` (`camellia-flap`, x 50.0 · y 37.0)
-  - 5컷 `와락!` (`camellia-tumble`, x 51.0 · y 81.0)
-  - 원화는 `https://lh3.googleusercontent.com/d/<ID>=w1280` 주소를 씁니다(Drive 공개 파일 직링크).
-- **《네온 루프탑》**(`neon-01`) — 4컷 인터랙티브 원화(`neon-dash` · `neon-wire` · `neon-zip` · `neon-land`) + BGM(`demo/neon/bgm.mp3`) + 효과음 4종
+- **6개 장르 · 23편** — 장르 순서: 📖 `4컷 만화`(맨 앞 책장) · `액션 · 판타지` · `로맨스 · 드라마` · `미스터리 · 스릴러` · `일상 · 개그` · `SF · 단편 실험작`
+  - 장르별 편수: `4컷 만화` 2 · `액션 · 판타지` 3 · `로맨스 · 드라마` 6 · `미스터리 · 스릴러` 4 · `일상 · 개그` 4 · `SF · 단편 실험작` 4
 - **《그녀의 부드러운 머릿결》**(`rom-hair-01`) — 순정만화 4컷 · 2컷 `슥`(`hair-stroke`) 핸들
 - **《빨간 우산》**(`red-umbrella-01`, 로맨스 · 드라마) — 세로형 5컷(1260×1260) · 2컷 `탁!`(`umbrella-tap`, x 59.0 · y 57.5 · r 12) 우산 터치(시작 `cut2_start.webp` → `over` `cut2_end.webp`) + AI BGM(`demo/red_umbrella/bgm.mp3`) + 우산 펴기 효과음(`sfx_umbrella_open.mp3`) + 빗소리(`sfx_rain.mp3`)
-- **《첫 비행》**(`first-flight-01`, `4컷 만화` — 📖 `#F59E0B`) — 4컷 만화(800×800) · 4번째 칸 `톡!`(`umbrella-tap`, x 50 · y 50 · r 22, 시작 `cut4_q.webp` → `over` `cut4.webp`) + AI BGM(`demo/first_flight/bgm.mp3`) + 공개 효과음(`sfx_reveal.mp3`)
+- **《첫 비행》**(`first-flight-01`, `4컷 만화` — 📖 `#F59E0B`, 장르 맨 앞·대표 배너) — 4컷 만화(800×800) · 4번째 칸 `톡!`(`umbrella-tap`, x 50 · y 50 · r 22, 시작 `cut4_q.webp` → `over` `cut4.webp`) + AI BGM(`demo/first_flight/bgm.mp3`) + 공개 효과음(`sfx_reveal.mp3`)
 - **《세상에서 제일 무서운 괴물》**(`scariest-monster-01`, `4컷 만화`) — 4컷 만화(1000×1000) · 4번째 칸 `톡!`(`umbrella-tap`, x 50 · y 50 · r 22, 시작 `cut4_q.webp` → `over` `cut4.webp`) + AI BGM(`demo/scariest_monster/bgm.mp3`) + 공개 효과음(`sfx_reveal.mp3`)
+- **대표 배너**(`banner`·`banners`, 4개): 《첫 비행》 → 《세상에서 제일 무서운 괴물》 → 《빨간 우산》 → 《그녀의 부드러운 머릿결》
 - 나머지 19편 — 데모·모션 패널·원고 슬롯(`placeholder`)
+
+### 보류·정리된 작품
+
+- **《네온 루프탑》**(`neon-01`, 액션 · 판타지) — **보류(비노출)**. 애니메이션 다듬기 전까지 `catalog.json`에서 뺐습니다. 원본 JSON은 `archive/neon-01.hold.json`의 `work`에 그대로 있고, 복원은 `genres[action].works.insert(0, work)` 한 줄이면 됩니다. 에셋 폴더 `demo/neon/`는 손대지 않고 유지합니다.
+- **《동백꽃》**(`camellia-01`) — **완전 삭제**(2026-12-29). 원화는 저장소 밖 Drive 직링크였고 `catalog.json`에서 빠졌습니다. 앱 호환용 연출 이름 `camellia-poke`·`camellia-flap`·`camellia-tumble`과 소리 파일 이름만 아래 표에 남아 있습니다.
 
 ## 구조 (schema 1)
 
@@ -34,34 +35,34 @@
   "schema": 1,
   "app": "터치툰",
   "slogan": "구경꾼에서 주인공으로",
-  "updatedAt": "2026-12-23T18:34:36+09:00",   // 저장할 때마다 자동 갱신
-  "banner":  { "workId": "neon-01", "eyebrow": "…", "title": "…", "subtitle": "…", "cta": "1화 바로 보기" },
-  "banners": [ { "workId": "rom-hair-01", … } ],
+  "updatedAt": "2026-12-29T08:26:04+09:00",   // 저장할 때마다 자동 갱신
+  "banner":  { "workId": "first-flight-01", "eyebrow": "…", "title": "…", "subtitle": "…", "cta": "1화 바로 보기" },
+  "banners": [ { "workId": "first-flight-01", … }, { "workId": "scariest-monster-01", … }, … ],
   "genres": [
     {
-      "id": "romance", "name": "로맨스 · 드라마", "icon": "💌", "accent": "#FF375F",
+      "id": "fourcut", "name": "4컷 만화", "icon": "📖", "accent": "#F59E0B",
       "works": [
         {
-          "id": "camellia-01",            // 고유 id (중복 금지)
-          "title": "동백꽃",
-          "author": "김유정 (원작 · 1936 · Public Domain)",
-          "badges": ["터치 인터랙션", "단편", "고전 명작"],
+          "id": "first-flight-01",       // 고유 id (중복 금지)
+          "title": "첫 비행",
+          "author": "뮤즈 · 4컷 만화",
+          "badges": ["터치 인터랙션", "4컷", "AI 음악"],
           "synopsis": "…",
-          "cover": { "from": "#F6D77A", "to": "#7A9A55", "accent": "#FFD44D", "pattern": "bokeh", "glyph": "🌼",
-                     "image": "https://lh3.googleusercontent.com/d/…=w1280" },
-          "genre": "romance",
+          "cover": { "from": "#9BD3F0", "to": "#F6D9A8", "accent": "#FFE9B0", "pattern": "bokeh", "glyph": "🐦",
+                     "image": "demo/first_flight/cover.webp" },
+          "genre": "fourcut",
           "preview": false,               // true 면 '미배포' — 관리자 앱 검수 중인 작품
           "episodes": [
             {
-              "id": "camellia-01-ep1", "no": 1, "title": "동백꽃", "kind": "animated",
-              "sub": "세로형 6컷 · 의성어 3단 핸들 (툭! · 퍼덕! · 와락!)",
-              "palette": ["#5a3a1e", "#ffd44d", "#8fae55"],
-              "bgm": "demo/neon/bgm.mp3", "bgmVolume": 0.4,      // 선택 · 없으면 BGM 없음
+              "id": "first-flight-01-ep1", "no": 1, "title": "첫 비행", "kind": "animated",
+              "sub": "4컷 만화 · 4번째 칸 톡 눌러 확인 · AI BGM",
+              "palette": ["#7FB8DC", "#FFE9B0", "#F6D9A8"],
+              "bgm": "demo/first_flight/bgm.mp3", "bgmVolume": 0.4,      // 선택 · 없으면 BGM 없음
               "scenes": [
-                { "t": "image", "src": "…", "w": 832, "h": 1248, "alt": "…" },
-                { "t": "image", "src": "…", "w": 832, "h": 1248, "alt": "…",
-                  "fx": "camellia-poke",                           // 효과 연출 이름
-                  "handle": { "x": 60.3, "y": 58.4, "word": "툭!" } // 터치 핸들 (x·y 는 그림 기준 %)
+                { "t": "image", "src": "demo/first_flight/cut1.webp", "w": 800, "h": 800, "alt": "…" },
+                { "t": "image", "src": "demo/first_flight/cut4_q.webp", "over": "demo/first_flight/cut4.webp",
+                  "w": 800, "h": 800, "fx": "umbrella-tap",               // 효과 연출 이름
+                  "handle": { "x": 50, "y": 50, "r": 22, "word": "톡!" } // 터치 핸들 (x·y 는 그림 기준 %)
                 }
               ]
             }
@@ -78,7 +79,7 @@
 | 항목 | 값 |
 | --- | --- |
 | `t` | `title` · `image` · `motion` · `speech` · `preview` · `video` |
-| `fx` | `touch` · `hair-stroke` · `neon-dash` · `neon-wire` · `neon-zip` · `neon-land` · `camellia-poke` · `camellia-flap` · `camellia-tumble` · `umbrella-tap` |
+| `fx` | `touch` · `hair-stroke` · `umbrella-tap` (앱 호환용으로 보류·삭제 작품의 연출 이름 `neon-*` · `camellia-*`도 남아 있음) |
 | `handle` | `{ "x": 0~100, "y": 0~100, "word": "툭!", "r": 8 }` — `x`·`y` 는 컷 그림 기준 백분율, `r` 은 터치 반경(그림 폭 기준 %, 없으면 8) |
 | `done` | 핸들을 다 만졌을 때 보여 줄 한 줄 안내 (선택) |
 | `alt` | 그림 설명(접근성) (선택) |
@@ -87,8 +88,8 @@
 
 | fx | 효과음(앱 자산) |
 | --- | --- |
-| `neon-dash` · `neon-wire` · `neon-zip` · `neon-land` | `demo/neon/sfx_rev.mp3` · `sfx_cling.mp3` · `sfx_zip.mp3` · `sfx_thud.mp3` |
-| `camellia-poke` · `camellia-flap` · `camellia-tumble` | `demo/camellia/sfx_poke.mp3` · `sfx_flap.mp3` · `sfx_tumble.mp3` |
+| `neon-dash` · `neon-wire` · `neon-zip` · `neon-land` (보류) | `demo/neon/sfx_rev.mp3` · `sfx_cling.mp3` · `sfx_zip.mp3` · `sfx_thud.mp3` |
+| `camellia-poke` · `camellia-flap` · `camellia-tumble` (삭제) | `demo/camellia/sfx_poke.mp3` · `sfx_flap.mp3` · `sfx_tumble.mp3` |
 | `umbrella-tap` | `demo/red_umbrella/sfx_umbrella_open.mp3` (장면 `sfx` 로 직접 지정 — 《첫 비행》·《세상에서 제일 무서운 괴물》은 각 폴더의 `sfx_reveal.mp3`) |
 
 장면에 `sfx` 주소(`sfx_*.mp3`)를 직접 넣으면 그 파일을 그대로 씁니다.
