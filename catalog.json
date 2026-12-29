@@ -2,7 +2,7 @@
   "schema": 1,
   "app": "터치툰",
   "slogan": "구경꾼에서 주인공으로",
-  "updatedAt": "2026-12-29T14:17:50+09:00",
+  "updatedAt": "2026-12-29T14:29:08+09:00",
   "banner": {
     "workId": "closed-door-01",
     "eyebrow": "📖 4컷 만화 · 터치화로 체험하기",
@@ -283,6 +283,87 @@
                   "done": "딸깍. 엄마의 절약정신.",
                   "sfx": "demo/charger_off/sfx_reveal.mp3",
                   "alt": "침대 밑 나무 바닥에 놓인 멀티탭, 빨간 전원 스위치가 꺼져 있고 충전기가 꽂혀 있다",
+                  "caption": "4번째 칸을 톡 눌러 확인해 보세요!"
+                }
+              ]
+            }
+          ],
+          "genre": "fourcut"
+        },
+        {
+          "id": "line2-jamsil-01",
+          "title": "2호선 잠실",
+          "author": "뮤즈 · 4컷 만화 14호",
+          "badges": [
+            "터치 인터랙션",
+            "4컷",
+            "AI 음악"
+          ],
+          "synopsis": "잠실역에서 어디로 가야 하느냐고 묻는 외국인. 이쪽 계단이라고 자신 있게 안내했는데… 이쪽도 저쪽도 똑같은 2호선! 아는 게 아는 게 아니었다. 마지막 네 번째 칸을 톡 눌러 확인해 보세요!",
+          "cover": {
+            "from": "#E6F3E7",
+            "to": "#1E7B45",
+            "accent": "#FFE9B0",
+            "pattern": "dots",
+            "glyph": "🚇",
+            "image": "demo/line2_jamsil/cover.webp"
+          },
+          "episodes": [
+            {
+              "id": "line2-jamsil-01-ep1",
+              "no": 1,
+              "title": "2호선 잠실",
+              "kind": "animated",
+              "sub": "4컷 만화 · 4번째 칸 톡 눌러 확인 · AI BGM",
+              "tag": "터치",
+              "palette": [
+                "#2D9C55",
+                "#FFE9B0",
+                "#1F3A5F"
+              ],
+              "bgm": "demo/line2_jamsil/bgm.mp3",
+              "bgmVolume": 0.4,
+              "scenes": [
+                {
+                  "t": "image",
+                  "src": "demo/line2_jamsil/cut1.webp",
+                  "w": 1000,
+                  "h": 1000,
+                  "alt": "잠실역 2호선 승강장, 휴대폰을 내밀며 길을 묻는 배낭 낀 외국인과 당황해 손사래 치는 파란 자켓 남자",
+                  "caption": "잠실인데… 어디로 가요?"
+                },
+                {
+                  "t": "image",
+                  "src": "demo/line2_jamsil/cut2.webp",
+                  "w": 1000,
+                  "h": 1000,
+                  "alt": "계단을 가리키며 다급하게 외치는 남자와 그 앞에서 헐레벌떡 계단을 뛰어오르는 외국인",
+                  "caption": "덜컹덜컹, 끼익! 서둘러요! 저쪽 계단 넘어요!"
+                },
+                {
+                  "t": "image",
+                  "src": "demo/line2_jamsil/cut3.webp",
+                  "w": 1000,
+                  "h": 1000,
+                  "alt": "2호선 원형 노선도 앞에서 이쪽저쪽을 번갈아 보며 식은땀 흘리는 남자",
+                  "caption": "어… 이쪽 저쪽 똑같네."
+                },
+                {
+                  "t": "image",
+                  "src": "demo/line2_jamsil/cut4_q.webp",
+                  "over": "demo/line2_jamsil/cut4.webp",
+                  "w": 1000,
+                  "h": 1000,
+                  "fx": "umbrella-tap",
+                  "handle": {
+                    "x": 50,
+                    "y": 50,
+                    "r": 22,
+                    "word": "톡!"
+                  },
+                  "done": "미안해요. 아는 게 아는 게 아니다.",
+                  "sfx": "demo/line2_jamsil/sfx_reveal.mp3",
+                  "alt": "반대편 열차 창문 너머로 땀을 뻘뻘 흘리며 손을 흔드는 외국인과 승강장에서 미안한 얼굴로 손을 흔드는 남자",
                   "caption": "4번째 칸을 톡 눌러 확인해 보세요!"
                 }
               ]
