@@ -2,15 +2,22 @@
   "schema": 1,
   "app": "터치툰",
   "slogan": "구경꾼에서 주인공으로",
-  "updatedAt": "2026-12-29T08:26:04+09:00",
+  "updatedAt": "2026-12-29T10:07:33+09:00",
   "banner": {
-    "workId": "first-flight-01",
+    "workId": "closed-door-01",
     "eyebrow": "📖 4컷 만화 · 터치화로 체험하기",
-    "title": "첫 비행",
-    "subtitle": "작은 파랑새의 두근두근 첫 비행 도전 — 마지막 네 번째 칸을 톡 눌러 확인해 보세요",
+    "title": "닫힌 문",
+    "subtitle": "닫힌 문 앞에서 하염없이 기다린 아이 — 문은 안에서 열리는 거였다. 마지막 네 번째 칸을 톡 눌러 확인해 보세요",
     "cta": "1화 바로 보기"
   },
   "banners": [
+    {
+      "workId": "closed-door-01",
+      "eyebrow": "📖 4컷 만화 · 터치화로 체험하기",
+      "title": "닫힌 문",
+      "subtitle": "닫힌 문 앞에서 하염없이 기다린 아이 — 문은 안에서 열리는 거였다. 마지막 네 번째 칸을 톡 눌러 확인해 보세요",
+      "cta": "1화 바로 보기"
+    },
     {
       "workId": "first-flight-01",
       "eyebrow": "📖 4컷 만화 · 터치화로 체험하기",
@@ -19,10 +26,10 @@
       "cta": "1화 바로 보기"
     },
     {
-      "workId": "scariest-monster-01",
-      "eyebrow": "📖 4컷 만화 · 터치 인터랙션",
-      "title": "세상에서 제일 무서운 괴물",
-      "subtitle": "깜깜한 밤, 벽에 나타난 거대한 그림자! 주걱 든 아기 강아지가 마주친 정체는…? — 네 번째 칸을 톡 눌러 보세요",
+      "workId": "snowman-spring-01",
+      "eyebrow": "📖 4컷 만화 · 감동 터치",
+      "title": "눈사람의 봄",
+      "subtitle": "봄이 오면 사라지는 눈사람 — 녹아 사라진 자리에서 진짜 봄이 피어난다. 네 번째 칸을 톡 눌러 보세요",
       "cta": "1화 바로 보기"
     },
     {
@@ -30,13 +37,6 @@
       "eyebrow": "터치툰 1호 · AI 음악",
       "title": "빨간 우산",
       "subtitle": "비 오는 한옥 골목, 닫힌 빨간 우산을 탁! 펴면 무지개가 걸려요 — 눌러서 펴 보세요",
-      "cta": "1화 바로 보기"
-    },
-    {
-      "workId": "rom-hair-01",
-      "eyebrow": "터치툰 대표작 · 순정만화 1화",
-      "title": "그녀의 부드러운 머릿결",
-      "subtitle": "노을빛 창가, 머릿결 위에 멈춘 다정한 손 — 손끝으로 아래로 슥 쓰다듬어 보세요",
       "cta": "1화 바로 보기"
     }
   ],
@@ -48,9 +48,90 @@
       "accent": "#F59E0B",
       "works": [
         {
+          "id": "closed-door-01",
+          "title": "닫힌 문",
+          "author": "뮤즈 · 4컷 만화 8호",
+          "badges": [
+            "터치 인터랙션",
+            "4컷",
+            "AI 음악"
+          ],
+          "synopsis": "닫힌 문 앞에서 하염없이 기다리고 두드리던 아이. 문은 밖에서 두드리는 게 아니라 안에서 열리는 거였다. 마지막 네 번째 칸을 톡 눌러 확인해 보세요!",
+          "cover": {
+            "from": "#F7DDAE",
+            "to": "#8E5A2B",
+            "accent": "#FFE9B0",
+            "pattern": "rays",
+            "glyph": "🚪",
+            "image": "demo/closed_door/cover.webp"
+          },
+          "episodes": [
+            {
+              "id": "closed-door-01-ep1",
+              "no": 1,
+              "title": "닫힌 문",
+              "kind": "animated",
+              "sub": "4컷 만화 · 4번째 칸 톡 눌러 확인 · AI BGM",
+              "tag": "터치",
+              "palette": [
+                "#F2C57C",
+                "#FFE9B0",
+                "#8E5A2B"
+              ],
+              "bgm": "demo/closed_door/bgm.mp3",
+              "bgmVolume": 0.4,
+              "scenes": [
+                {
+                  "t": "image",
+                  "src": "demo/closed_door/cut1.webp",
+                  "w": 1016,
+                  "h": 1016,
+                  "alt": "닫힌 나무 문 앞에 쪼그려 앉아 무릎을 안고 웅크린 검은 단발 소녀, 문 아래로 노란 빛이 새어 나온다",
+                  "caption": "열어 줘."
+                },
+                {
+                  "t": "image",
+                  "src": "demo/closed_door/cut2.webp",
+                  "w": 1016,
+                  "h": 1016,
+                  "alt": "노란 스웨터 소녀가 닫힌 문 앞에 서서 손을 올려 조심스럽게 문을 두드린다",
+                  "caption": "더 세게 두드렸다."
+                },
+                {
+                  "t": "image",
+                  "src": "demo/closed_door/cut3.webp",
+                  "w": 1016,
+                  "h": 1016,
+                  "alt": "소녀가 문을 향해 양손으로 세게 두드린다, 문 아래로 노란 빛이 더 밝아진다",
+                  "caption": "주저앉아 등을 기댔다."
+                },
+                {
+                  "t": "image",
+                  "src": "demo/closed_door/cut4_q.webp",
+                  "over": "demo/closed_door/cut4.webp",
+                  "w": 1016,
+                  "h": 1016,
+                  "fx": "umbrella-tap",
+                  "handle": {
+                    "x": 50,
+                    "y": 50,
+                    "r": 22,
+                    "word": "톡!"
+                  },
+                  "done": "문은 안에서 열리는 거였다.",
+                  "sfx": "demo/closed_door/sfx_reveal.mp3",
+                  "alt": "문이 활짝 열리고 노란 가디건을 입은 어른이 미소 지으며 소녀에게 손을 내민다",
+                  "caption": "4번째 칸을 톡 눌러 확인해 보세요!"
+                }
+              ]
+            }
+          ],
+          "genre": "fourcut"
+        },
+        {
           "id": "first-flight-01",
           "title": "첫 비행",
-          "author": "뮤즈 · 4컷 만화",
+          "author": "뮤즈 · 4컷 만화 1호",
           "badges": [
             "터치 인터랙션",
             "4컷",
@@ -122,6 +203,168 @@
                   "sfx": "demo/first_flight/sfx_reveal.mp3",
                   "alt": "노을 하늘을 나는 엄마 파랑새 등에 올라탄 새끼 파랑새",
                   "caption": "4번째 칸을 톡 눌러 정체를 확인해 보세요!"
+                }
+              ]
+            }
+          ],
+          "genre": "fourcut"
+        },
+        {
+          "id": "hidden-roots-01",
+          "title": "안 보이는 뿌리",
+          "author": "뮤즈 · 4컷 만화 3호",
+          "badges": [
+            "터치 인터랙션",
+            "4컷",
+            "AI 음악"
+          ],
+          "synopsis": "왜 내 화분만 안 자라는 걸까? 옆 화분은 쑥쑥 커 가는데, 내 새싹은 꿈쩍도 안 한다. 그만둘까 망설이던 마지막 칸에서 발견한 것은 흙속 깊이 뻗어 있던 황금빛 뿌리.",
+          "cover": {
+            "from": "#BFE3F5",
+            "to": "#F3D8A6",
+            "accent": "#FFE9B0",
+            "pattern": "petals",
+            "glyph": "🌱",
+            "image": "demo/hidden_roots/cover.webp"
+          },
+          "episodes": [
+            {
+              "id": "hidden-roots-01-ep1",
+              "no": 1,
+              "title": "안 보이는 뿌리",
+              "kind": "animated",
+              "sub": "4컷 만화 · 4번째 칸 톡 눌러 확인 · AI BGM",
+              "tag": "터치",
+              "palette": [
+                "#8FBF7A",
+                "#F2C57C",
+                "#FFE9B0"
+              ],
+              "bgm": "demo/hidden_roots/bgm.mp3",
+              "bgmVolume": 0.4,
+              "scenes": [
+                {
+                  "t": "image",
+                  "src": "demo/hidden_roots/cut1.webp",
+                  "w": 800,
+                  "h": 800,
+                  "alt": "화단 앞에 쪼그려 앉아 작은 새싹 화분을 들여다보는 멜빵바지 아이, 옆엔 잎이 무성한 큰 화분",
+                  "caption": "왜 안 자라?"
+                },
+                {
+                  "t": "image",
+                  "src": "demo/hidden_roots/cut2.webp",
+                  "w": 800,
+                  "h": 800,
+                  "alt": "창가에서 주황 물조리개로 작은 화분에 물을 주는 걱정스러운 얼굴의 아이",
+                  "caption": "쟤만 쑥쑥 커."
+                },
+                {
+                  "t": "image",
+                  "src": "demo/hidden_roots/cut3.webp",
+                  "w": 800,
+                  "h": 800,
+                  "alt": "큰 파란 화분을 올려다보며 턱을 괴고 시무룩해하는 아이",
+                  "caption": "그만둘까…"
+                },
+                {
+                  "t": "image",
+                  "src": "demo/hidden_roots/cut4_q.webp",
+                  "over": "demo/hidden_roots/cut4.webp",
+                  "w": 800,
+                  "h": 800,
+                  "fx": "umbrella-tap",
+                  "handle": {
+                    "x": 50,
+                    "y": 50,
+                    "r": 22,
+                    "word": "톡!"
+                  },
+                  "done": "안 보이는 곳에서 먼저 자란다.",
+                  "sfx": "demo/hidden_roots/sfx_reveal.mp3",
+                  "alt": "화분 흙속 깊이 황금빛으로 빛나는 뿌리를 보고 환하게 웃는 아이",
+                  "caption": "4번째 칸을 톡 눌러 확인해 보세요!"
+                }
+              ]
+            }
+          ],
+          "genre": "fourcut"
+        },
+        {
+          "id": "snowman-spring-01",
+          "title": "눈사람의 봄",
+          "author": "뮤즈 · 4컷 만화 4호",
+          "badges": [
+            "터치 인터랙션",
+            "4컷",
+            "AI 음악"
+          ],
+          "synopsis": "봄이 오면 사라지는 눈사람. 그늘에 숨고 모자를 푹 눌러 써도 햇살은 점점 따뜻해지고 몸은 조금씩 녹아 내린다. 마지막 네 번째 칸에서 눈사람은 진짜 봄이 된다.",
+          "cover": {
+            "from": "#CFE8F7",
+            "to": "#F7C7C0",
+            "accent": "#FFE9B0",
+            "pattern": "petals",
+            "glyph": "☃️",
+            "image": "demo/snowman_spring/cover.webp"
+          },
+          "episodes": [
+            {
+              "id": "snowman-spring-01-ep1",
+              "no": 1,
+              "title": "눈사람의 봄",
+              "kind": "animated",
+              "sub": "4컷 만화 · 4번째 칸 톡 눌러 확인 · AI BGM",
+              "tag": "터치",
+              "palette": [
+                "#BFE0F2",
+                "#F7C7C0",
+                "#FFE9B0"
+              ],
+              "bgm": "demo/snowman_spring/bgm.mp3",
+              "bgmVolume": 0.4,
+              "scenes": [
+                {
+                  "t": "image",
+                  "src": "demo/snowman_spring/cut1.webp",
+                  "w": 800,
+                  "h": 800,
+                  "alt": "꽃이 핀 봄 들판 가장자리, 살짝 녹은 웅덩이 옆에 서서 해를 바라보는 빨간 목도리 눈사람",
+                  "caption": "봄이 오면 난 사라져."
+                },
+                {
+                  "t": "image",
+                  "src": "demo/snowman_spring/cut2.webp",
+                  "w": 800,
+                  "h": 800,
+                  "alt": "노을빛 눈밭에 서서 걱정스러운 표정으로 해를 올려다보는 눈사람, 발밑에 새싹이 돋는다",
+                  "caption": "그늘에 숨고 모자를 눌렀다."
+                },
+                {
+                  "t": "image",
+                  "src": "demo/snowman_spring/cut3.webp",
+                  "w": 800,
+                  "h": 800,
+                  "alt": "소나무 그늘 아래 숨고 고깔모자를 푹 눌러쓴 눈사람, 이마에 땀방울이 맺혀 있다",
+                  "caption": "햇살에 조금씩 녹는다."
+                },
+                {
+                  "t": "image",
+                  "src": "demo/snowman_spring/cut4_q.webp",
+                  "over": "demo/snowman_spring/cut4.webp",
+                  "w": 800,
+                  "h": 800,
+                  "fx": "umbrella-tap",
+                  "handle": {
+                    "x": 50,
+                    "y": 50,
+                    "r": 22,
+                    "word": "톡!"
+                  },
+                  "done": "사라진 게 아니라, 봄이 됐다.",
+                  "sfx": "demo/snowman_spring/sfx_reveal.mp3",
+                  "alt": "눈사람이 녹아 없어진 자리에 고깔모자와 빨간 목도리만 남고, 그 옆으로 노란 수선화와 분홍 튤립이 활짝 피었다",
+                  "caption": "4번째 칸을 톡 눌러 확인해 보세요!"
                 }
               ]
             }
@@ -208,109 +451,662 @@
             }
           ],
           "genre": "fourcut"
-        }
-      ]
-    },
-    {
-      "id": "action",
-      "name": "액션 · 판타지",
-      "icon": "⚔️",
-      "accent": "#FF453A",
-      "works": [
+        },
         {
-          "id": "act-02",
-          "title": "화룡 소환사",
-          "author": "데모 작가 A",
+          "id": "upside-down-hat-01",
+          "title": "거꾸로 쓴 모자",
+          "author": "뮤즈 · 4컷 만화 2호",
           "badges": [
-            "연재중"
+            "터치 인터랙션",
+            "4컷",
+            "AI 음악"
           ],
-          "synopsis": "계약한 용이 잠든 사이 마을을 덮친 불길. 소환사는 아직 어린 화룡을 깨워야 한다.",
+          "synopsis": "공원에서 공을 받으려다 빨간 야구모자를 거꾸로 쓴 여자아이. 앞이 안 보여 비틀비틀, 공은 점점 더 멀리 굴러간다. 그런데 거꾸로가 아이를 살렸다!",
           "cover": {
-            "from": "#1a0b08",
-            "to": "#5c1f0a",
-            "accent": "#ff8a3d",
-            "pattern": "rays",
-            "glyph": "🔥"
+            "from": "#BFE3F5",
+            "to": "#A9D07A",
+            "accent": "#FFE9B0",
+            "pattern": "bokeh",
+            "glyph": "🧢",
+            "image": "demo/upside_down_hat/cover.webp"
           },
           "episodes": [
             {
-              "id": "act-02-ep1",
+              "id": "upside-down-hat-01-ep1",
               "no": 1,
-              "title": "잠든 화룡",
-              "kind": "placeholder"
-            },
-            {
-              "id": "act-02-ep2",
-              "no": 2,
-              "title": "재의 계약",
-              "kind": "placeholder"
-            },
-            {
-              "id": "act-02-ep3",
-              "no": 3,
-              "title": "불꽃의 고개",
-              "kind": "placeholder"
+              "title": "거꾸로 쓴 모자",
+              "kind": "animated",
+              "sub": "4컷 만화 · 4번째 칸 톡 눌러 확인 · AI BGM",
+              "tag": "터치",
+              "palette": [
+                "#9BD3F0",
+                "#D2793B",
+                "#FFE9B0"
+              ],
+              "bgm": "demo/upside_down_hat/bgm.mp3",
+              "bgmVolume": 0.4,
+              "scenes": [
+                {
+                  "t": "image",
+                  "src": "demo/upside_down_hat/cut1.webp",
+                  "w": 800,
+                  "h": 800,
+                  "alt": "공원 잔디밭에서 빨간 야구모자가 눈까지 내려온 채 양손을 더듬는 여자아이, 옆에 알록달록 공이 굴러간다",
+                  "caption": "앞이 안 보여."
+                },
+                {
+                  "t": "image",
+                  "src": "demo/upside_down_hat/cut2.webp",
+                  "w": 800,
+                  "h": 800,
+                  "alt": "모자를 벗기려 양손으로 모자를 붙잡고 씨름하는 여자아이, 공은 더 멀리 굴러간다",
+                  "caption": "벗겨져, 제발."
+                },
+                {
+                  "t": "image",
+                  "src": "demo/upside_down_hat/cut3.webp",
+                  "w": 800,
+                  "h": 800,
+                  "alt": "모자를 벗지 못한 채 서 있는 여자아이 머리 위로 알록달록 공이 날아든다",
+                  "caption": "어? 무슨 소리?"
+                },
+                {
+                  "t": "image",
+                  "src": "demo/upside_down_hat/cut4_q.webp",
+                  "over": "demo/upside_down_hat/cut4.webp",
+                  "w": 800,
+                  "h": 800,
+                  "fx": "umbrella-tap",
+                  "handle": {
+                    "x": 50,
+                    "y": 50,
+                    "r": 22,
+                    "word": "톡!"
+                  },
+                  "done": "거꾸로가 나를 살렸다.",
+                  "sfx": "demo/upside_down_hat/sfx_reveal.mp3",
+                  "alt": "모자를 벗어 들고 환하게 웃으며 알록달록 공을 두 손으로 받아 내는 여자아이",
+                  "caption": "4번째 칸을 톡 눌러 확인해 보세요!"
+                }
+              ]
             }
           ],
-          "genre": "action"
+          "genre": "fourcut"
         },
         {
-          "id": "act-03",
-          "title": "제로의 각성",
-          "author": "작가 김데모",
+          "id": "little-star-path-01",
+          "title": "작은 별의 길",
+          "author": "뮤즈 · 4컷 만화 5호",
           "badges": [
-            "단편"
+            "터치 인터랙션",
+            "4컷",
+            "AI 음악"
           ],
-          "synopsis": "능력이 0으로 측정된 소년이 마지막 관문에서 진짜 힘을 보여 준다.",
+          "synopsis": "큰 별들 옆에서 유난히 작아 보이는 아기 별. 구름이 빛을 가려 주저앉으려는 순간, 작은 빛들이 모여 밤하늘에 반짝이는 별빛 길이 된다.",
           "cover": {
-            "from": "#0a1a1f",
-            "to": "#12405c",
-            "accent": "#5fe0ff",
-            "pattern": "burst",
-            "glyph": "💥"
+            "from": "#1B2450",
+            "to": "#6B5FA8",
+            "accent": "#FFE08A",
+            "pattern": "stars",
+            "glyph": "⭐",
+            "image": "demo/little_star_path/cover.webp"
           },
           "episodes": [
             {
-              "id": "act-03-ep1",
+              "id": "little-star-path-01-ep1",
               "no": 1,
-              "title": "0에서 1로",
-              "kind": "placeholder"
+              "title": "작은 별의 길",
+              "kind": "animated",
+              "sub": "4컷 만화 · 4번째 칸 톡 눌러 확인 · AI BGM",
+              "tag": "터치",
+              "palette": [
+                "#1B2450",
+                "#FFE08A",
+                "#6B5FA8"
+              ],
+              "bgm": "demo/little_star_path/bgm.mp3",
+              "bgmVolume": 0.4,
+              "scenes": [
+                {
+                  "t": "image",
+                  "src": "demo/little_star_path/cut1.webp",
+                  "w": 800,
+                  "h": 800,
+                  "alt": "별이 총총한 밤하늘 아래, 금빛 꼬리를 그리며 언덕 위로 내려오는 작은 아기 별, 언덕엔 아이 둘이 앉아 있다",
+                  "caption": "난 너무 약해."
+                },
+                {
+                  "t": "image",
+                  "src": "demo/little_star_path/cut2.webp",
+                  "w": 800,
+                  "h": 800,
+                  "alt": "밤하늘에 외로이 떠서 시무룩한 얼굴을 한 작은 아기 별",
+                  "caption": "큰 별 옆, 더 작아 보인다."
+                },
+                {
+                  "t": "image",
+                  "src": "demo/little_star_path/cut3.webp",
+                  "w": 800,
+                  "h": 800,
+                  "alt": "커다란 금빛 별 세 개 옆에서 한없이 작아 보이는 아기 별",
+                  "caption": "구름이 빛을 가린다."
+                },
+                {
+                  "t": "image",
+                  "src": "demo/little_star_path/cut4_q.webp",
+                  "over": "demo/little_star_path/cut4.webp",
+                  "w": 800,
+                  "h": 800,
+                  "fx": "umbrella-tap",
+                  "handle": {
+                    "x": 50,
+                    "y": 50,
+                    "r": 22,
+                    "word": "톡!"
+                  },
+                  "done": "약한 빛도 모이면 길이 된다.",
+                  "sfx": "demo/little_star_path/sfx_reveal.mp3",
+                  "alt": "짙은 구름을 뚫고 수많은 작은 별과 아기 별이 손을 잡아 반짝이는 별빛 길을 이루었다",
+                  "caption": "4번째 칸을 톡 눌러 확인해 보세요!"
+                }
+              ]
             }
           ],
-          "genre": "action"
+          "genre": "fourcut"
         },
         {
-          "id": "act-04",
-          "title": "폭풍의 계약자",
-          "author": "그릴자유 샘플",
+          "id": "single-sock-01",
+          "title": "짝 잃은 양말",
+          "author": "뮤즈 · 4컷 만화 6호",
           "badges": [
-            "원고 준비"
+            "터치 인터랙션",
+            "4컷",
+            "AI 음악"
           ],
-          "synopsis": "폭풍을 팔고 사는 상인과 계약한 소녀의 모험. 원고를 받는 대로 이 자리에 채워집니다.",
+          "synopsis": "서랍 속에서 짝을 잃어버린 빨간 물방울 양말. 옷가지를 다 뒤져도 짝은 없고, 혼자 축 처진다. 그러나 짝은 닮은 게 아니라, 같이 가는 것이었다.",
           "cover": {
-            "from": "#10141f",
-            "to": "#3b4a6b",
-            "accent": "#9fc1ff",
+            "from": "#FFF1DC",
+            "to": "#F1A58A",
+            "accent": "#FFE9B0",
+            "pattern": "dots",
+            "glyph": "🧦",
+            "image": "demo/single_sock/cover.webp"
+          },
+          "episodes": [
+            {
+              "id": "single-sock-01-ep1",
+              "no": 1,
+              "title": "짝 잃은 양말",
+              "kind": "animated",
+              "sub": "4컷 만화 · 4번째 칸 톡 눌러 확인 · AI BGM",
+              "tag": "터치",
+              "palette": [
+                "#FFF1DC",
+                "#F28B6E",
+                "#8FBFB0"
+              ],
+              "bgm": "demo/single_sock/bgm.mp3",
+              "bgmVolume": 0.4,
+              "scenes": [
+                {
+                  "t": "image",
+                  "src": "demo/single_sock/cut1.webp",
+                  "w": 800,
+                  "h": 800,
+                  "alt": "햇살 드는 방 서랍 위에 외로이 서 있는 빨간 물방울무늬 양말",
+                  "caption": "내 짝 어디 갔지?"
+                },
+                {
+                  "t": "image",
+                  "src": "demo/single_sock/cut2.webp",
+                  "w": 800,
+                  "h": 800,
+                  "alt": "열린 서랍 끝에 걸터앉아 시무룩한 얼굴로 앉아 있는 물방울무늬 양말",
+                  "caption": "서랍을 뒤진다."
+                },
+                {
+                  "t": "image",
+                  "src": "demo/single_sock/cut3.webp",
+                  "w": 800,
+                  "h": 800,
+                  "alt": "옷가지가 가득한 서랍 속을 뒤지며 파란 청바지를 들춰 보는 물방울무늬 양말",
+                  "caption": "혼자 축 처진다."
+                },
+                {
+                  "t": "image",
+                  "src": "demo/single_sock/cut4_q.webp",
+                  "over": "demo/single_sock/cut4.webp",
+                  "w": 800,
+                  "h": 800,
+                  "fx": "umbrella-tap",
+                  "handle": {
+                    "x": 50,
+                    "y": 50,
+                    "r": 22,
+                    "word": "톡!"
+                  },
+                  "done": "짝은 닮은 게 아니라, 같이 가는 것.",
+                  "sfx": "demo/single_sock/sfx_reveal.mp3",
+                  "alt": "파란 별무늬 바지를 입은 두 다리에 물방울무늬 양말과 청록 줄무늬 양말이 나란히 신겨져 환하게 웃고 있다",
+                  "caption": "4번째 칸을 톡 눌러 확인해 보세요!"
+                }
+              ]
+            }
+          ],
+          "genre": "fourcut"
+        },
+        {
+          "id": "heavy-house-01",
+          "title": "무거운 집",
+          "author": "뮤즈 · 4컷 만화 7호",
+          "badges": [
+            "터치 인터랙션",
+            "4컷",
+            "AI 음악"
+          ],
+          "synopsis": "너무 무거운 등껍질을 벗어 두고 홀가분하게 떠난 달팽이. 하지만 쏟아지는 비 속에서, 무거운 등껍질이 바로 나를 지켜 주던 집이었다는 걸 알게 된다.",
+          "cover": {
+            "from": "#E9F2DF",
+            "to": "#C98B52",
+            "accent": "#FFE9B0",
+            "pattern": "rain",
+            "glyph": "🐌",
+            "image": "demo/heavy_house/cover.webp"
+          },
+          "episodes": [
+            {
+              "id": "heavy-house-01-ep1",
+              "no": 1,
+              "title": "무거운 집",
+              "kind": "animated",
+              "sub": "4컷 만화 · 4번째 칸 톡 눌러 확인 · AI BGM",
+              "tag": "터치",
+              "palette": [
+                "#9BBE7A",
+                "#C98B52",
+                "#FFE9B0"
+              ],
+              "bgm": "demo/heavy_house/bgm.mp3",
+              "bgmVolume": 0.4,
+              "scenes": [
+                {
+                  "t": "image",
+                  "src": "demo/heavy_house/cut1.webp",
+                  "w": 800,
+                  "h": 800,
+                  "alt": "꽃 핀 정원 오솔길, 주황 등껍질을 지고 낑낑대며 걷는 민트색 달팽이",
+                  "caption": "너무 무거워."
+                },
+                {
+                  "t": "image",
+                  "src": "demo/heavy_house/cut2.webp",
+                  "w": 800,
+                  "h": 800,
+                  "alt": "이마에 땀방울을 맺고 무거운 등껍질을 지고 낑낑대는 달팽이",
+                  "caption": "벗어 두고 간다."
+                },
+                {
+                  "t": "image",
+                  "src": "demo/heavy_house/cut3.webp",
+                  "w": 800,
+                  "h": 800,
+                  "alt": "등껍질을 벗어 두고 홀가분하게 미소 짓는 달팽이와 그 뒤에 놓인 빈 등껍질",
+                  "caption": "비가 쏟아진다."
+                },
+                {
+                  "t": "image",
+                  "src": "demo/heavy_house/cut4_q.webp",
+                  "over": "demo/heavy_house/cut4.webp",
+                  "w": 800,
+                  "h": 800,
+                  "fx": "umbrella-tap",
+                  "handle": {
+                    "x": 50,
+                    "y": 50,
+                    "r": 22,
+                    "word": "톡!"
+                  },
+                  "done": "무거운 게, 나를 지키고 있었다.",
+                  "sfx": "demo/heavy_house/sfx_reveal.mp3",
+                  "alt": "쏟아지는 비 속에서 등껍질 속에 쏙 들어가 편안하게 웃는 달팽이",
+                  "caption": "4번째 칸을 톡 눌러 확인해 보세요!"
+                }
+              ]
+            }
+          ],
+          "genre": "fourcut"
+        },
+        {
+          "id": "flipped-umbrella-01",
+          "title": "뒤집힌 우산",
+          "author": "뮤즈 · 4컷 만화 9호",
+          "badges": [
+            "터치 인터랙션",
+            "4컷",
+            "AI 음악"
+          ],
+          "synopsis": "비 오는 날, 연잎 우산이 바람에 뒤집혔다! 망했다고 생각한 순간, 뒤집힌 우산은 넓은 웅덩이를 유유히 건너는 멋진 배가 된다.",
+          "cover": {
+            "from": "#DDF0D6",
+            "to": "#BDE0F2",
+            "accent": "#FFE9B0",
+            "pattern": "rain",
+            "glyph": "☂️",
+            "image": "demo/flipped_umbrella/cover.webp"
+          },
+          "episodes": [
+            {
+              "id": "flipped-umbrella-01-ep1",
+              "no": 1,
+              "title": "뒤집힌 우산",
+              "kind": "animated",
+              "sub": "4컷 만화 · 4번째 칸 톡 눌러 확인 · AI BGM",
+              "tag": "터치",
+              "palette": [
+                "#8FC97A",
+                "#BDE0F2",
+                "#FFE9B0"
+              ],
+              "bgm": "demo/flipped_umbrella/bgm.mp3",
+              "bgmVolume": 0.4,
+              "scenes": [
+                {
+                  "t": "image",
+                  "src": "demo/flipped_umbrella/cut1.webp",
+                  "w": 800,
+                  "h": 800,
+                  "alt": "연못가 풀숲, 연잎을 우산처럼 쓰고 서 있는 귀여운 초록 개구리",
+                  "caption": "비 와도 괜찮아."
+                },
+                {
+                  "t": "image",
+                  "src": "demo/flipped_umbrella/cut2.webp",
+                  "w": 800,
+                  "h": 800,
+                  "alt": "빗줄기 속에서 연잎 우산을 들고 환하게 웃는 개구리, 물방울이 튄다",
+                  "caption": "망했다."
+                },
+                {
+                  "t": "image",
+                  "src": "demo/flipped_umbrella/cut3.webp",
+                  "w": 800,
+                  "h": 800,
+                  "alt": "바람에 연잎 우산이 뒤집혀 날아가고, 놀라 양손을 번쩍 든 개구리",
+                  "caption": "웅덩이가 너무 넓어."
+                },
+                {
+                  "t": "image",
+                  "src": "demo/flipped_umbrella/cut4_q.webp",
+                  "over": "demo/flipped_umbrella/cut4.webp",
+                  "w": 800,
+                  "h": 800,
+                  "fx": "umbrella-tap",
+                  "handle": {
+                    "x": 50,
+                    "y": 50,
+                    "r": 22,
+                    "word": "톡!"
+                  },
+                  "done": "우산은 뒤집히면 배가 된다.",
+                  "sfx": "demo/flipped_umbrella/sfx_reveal.mp3",
+                  "alt": "뒤집힌 연잎 우산을 배 삼아 나뭇가지 노를 저으며 연못을 유유히 건너는 개구리",
+                  "caption": "4번째 칸을 톡 눌러 확인해 보세요!"
+                }
+              ]
+            }
+          ],
+          "genre": "fourcut"
+        },
+        {
+          "id": "lost-balloon-01",
+          "title": "놓친 풍선",
+          "author": "뮤즈 · 4컷 만화 10호",
+          "badges": [
+            "터치 인터랙션",
+            "4컷",
+            "AI 음악"
+          ],
+          "synopsis": "손을 놓아버린 빨간 풍선이 하늘로 점점 멀어져 간다. 눈물이 나려는 순간, 풍선은 노을 속 갈매기 떼와 함께 먼저 날아간 것이었다.",
+          "cover": {
+            "from": "#BFE3F5",
+            "to": "#F7D9A8",
+            "accent": "#FFE9B0",
+            "pattern": "bokeh",
+            "glyph": "🎈",
+            "image": "demo/lost_balloon/cover.webp"
+          },
+          "episodes": [
+            {
+              "id": "lost-balloon-01-ep1",
+              "no": 1,
+              "title": "놓친 풍선",
+              "kind": "animated",
+              "sub": "4컷 만화 · 4번째 칸 톡 눌러 확인 · AI BGM",
+              "tag": "터치",
+              "palette": [
+                "#8FC9EA",
+                "#E85D4A",
+                "#FFE9B0"
+              ],
+              "bgm": "demo/lost_balloon/bgm.mp3",
+              "bgmVolume": 0.4,
+              "scenes": [
+                {
+                  "t": "image",
+                  "src": "demo/lost_balloon/cut1.webp",
+                  "w": 800,
+                  "h": 800,
+                  "alt": "초록 공원에서 하늘로 떠오르는 빨간 풍선을 양손 뻗어 잡으려는 노란 우비 소년",
+                  "caption": "내 풍선!"
+                },
+                {
+                  "t": "image",
+                  "src": "demo/lost_balloon/cut2.webp",
+                  "w": 800,
+                  "h": 800,
+                  "alt": "두 손을 높이 뻗어 풍선을 잡으려는 소년, 빨간 풍선은 손끝 위로 떠오른다",
+                  "caption": "점점 멀어져…"
+                },
+                {
+                  "t": "image",
+                  "src": "demo/lost_balloon/cut3.webp",
+                  "w": 800,
+                  "h": 800,
+                  "alt": "풍선이 점점 작아지는 하늘을 올려다보며 서 있는 소년의 뒷모습",
+                  "caption": "돌아와…"
+                },
+                {
+                  "t": "image",
+                  "src": "demo/lost_balloon/cut4_q.webp",
+                  "over": "demo/lost_balloon/cut4.webp",
+                  "w": 800,
+                  "h": 800,
+                  "fx": "umbrella-tap",
+                  "handle": {
+                    "x": 50,
+                    "y": 50,
+                    "r": 22,
+                    "word": "톡!"
+                  },
+                  "done": "놓친 게 아니라, 먼저 간 거였다.",
+                  "sfx": "demo/lost_balloon/sfx_reveal.mp3",
+                  "alt": "노을 진 하늘을 갈매기 떼와 나란히 날아가는 빨간 풍선을 환하게 바라보며 손을 흔드는 소년",
+                  "caption": "4번째 칸을 톡 눌러 확인해 보세요!"
+                }
+              ]
+            }
+          ],
+          "genre": "fourcut"
+        },
+        {
+          "id": "sandcastle-01",
+          "title": "모래성",
+          "author": "뮤즈 · 4컷 만화 11호",
+          "badges": [
+            "터치 인터랙션",
+            "4컷",
+            "AI 음악"
+          ],
+          "synopsis": "정성껏 쌓은 내 모래성에 파도가 밀려온다! 어어, 무너진다— 하지만 바다는 무너진 자리에 조개껍데기와 산호라는 선물을 남긴다.",
+          "cover": {
+            "from": "#CDEBF5",
+            "to": "#F7DFB5",
+            "accent": "#FFE9B0",
             "pattern": "waves",
-            "glyph": "🌪️"
+            "glyph": "🏰",
+            "image": "demo/sandcastle/cover.webp"
           },
           "episodes": [
             {
-              "id": "act-04-ep1",
+              "id": "sandcastle-01-ep1",
               "no": 1,
-              "title": "원고 교체 예정",
-              "kind": "placeholder"
+              "title": "모래성",
+              "kind": "animated",
+              "sub": "4컷 만화 · 4번째 칸 톡 눌러 확인 · AI BGM",
+              "tag": "터치",
+              "palette": [
+                "#8FD3E8",
+                "#F2C57C",
+                "#FFE9B0"
+              ],
+              "bgm": "demo/sandcastle/bgm.mp3",
+              "bgmVolume": 0.4,
+              "scenes": [
+                {
+                  "t": "image",
+                  "src": "demo/sandcastle/cut1.webp",
+                  "w": 787,
+                  "h": 786,
+                  "alt": "햇살 좋은 해변, 모래성을 앞에 두고 두 팔을 번쩍 든 노란 밀짚모자 소녀",
+                  "caption": "내 성이야."
+                },
+                {
+                  "t": "image",
+                  "src": "demo/sandcastle/cut2.webp",
+                  "w": 787,
+                  "h": 786,
+                  "alt": "노란 밀짚모자 소녀가 모래성 옆에 앉아 환하게 웃고, 양동이와 삽이 놓여 있다",
+                  "caption": "파도야, 오지 마."
+                },
+                {
+                  "t": "image",
+                  "src": "demo/sandcastle/cut3.webp",
+                  "w": 787,
+                  "h": 786,
+                  "alt": "커다란 파도가 밀려오자 모래성을 향해 양손을 뻗어 막아서는 놀란 소녀",
+                  "caption": "어어… 덮는다!"
+                },
+                {
+                  "t": "image",
+                  "src": "demo/sandcastle/cut4_q.webp",
+                  "over": "demo/sandcastle/cut4.webp",
+                  "w": 787,
+                  "h": 786,
+                  "fx": "umbrella-tap",
+                  "handle": {
+                    "x": 50,
+                    "y": 50,
+                    "r": 22,
+                    "word": "톡!"
+                  },
+                  "done": "무너진 자리에도 바다는 선물을 둔다.",
+                  "sfx": "demo/sandcastle/sfx_reveal.mp3",
+                  "alt": "파도가 지나간 자리에 조개껍데기와 산호, 불가사리로 단장된 모래성을 보고 환하게 웃는 소녀",
+                  "caption": "4번째 칸을 톡 눌러 확인해 보세요!"
+                }
+              ]
             }
           ],
-          "genre": "action"
+          "genre": "fourcut"
+        },
+        {
+          "id": "firefly-lamp-01",
+          "title": "반딧불 전등",
+          "author": "뮤즈 · 4컷 만화 12호",
+          "badges": [
+            "터치 인터랙션",
+            "4컷",
+            "AI 음악"
+          ],
+          "synopsis": "깜깜한 밤 숲길, 작은 반딧불이가 제 배불빛을 전등 삼아 길을 낸다. '그냥 끌까…' 주저하던 순간, 하나가 켜지자 숲 전체가 환하게 켜진다.",
+          "cover": {
+            "from": "#1A2547",
+            "to": "#7A6BB5",
+            "accent": "#FFE08A",
+            "pattern": "stars",
+            "glyph": "✨",
+            "image": "demo/firefly_lamp/cover.webp"
+          },
+          "episodes": [
+            {
+              "id": "firefly-lamp-01-ep1",
+              "no": 1,
+              "title": "반딧불 전등",
+              "kind": "animated",
+              "sub": "4컷 만화 · 4번째 칸 톡 눌러 확인 · AI BGM",
+              "tag": "터치",
+              "palette": [
+                "#1A2547",
+                "#FFE08A",
+                "#2E4A6B"
+              ],
+              "bgm": "demo/firefly_lamp/bgm.mp3",
+              "bgmVolume": 0.4,
+              "scenes": [
+                {
+                  "t": "image",
+                  "src": "demo/firefly_lamp/cut1.webp",
+                  "w": 784,
+                  "h": 780,
+                  "alt": "달빛 드는 밤 숲길, 배에서 노란 빛을 내며 날아오르는 작은 반딧불이",
+                  "caption": "이걸로 될까?"
+                },
+                {
+                  "t": "image",
+                  "src": "demo/firefly_lamp/cut2.webp",
+                  "w": 784,
+                  "h": 780,
+                  "alt": "어두운 숲길에서 시무룩한 표정으로 날아가는 반딧불이, 배불빛이 작게 빛난다",
+                  "caption": "앞이 안 보여."
+                },
+                {
+                  "t": "image",
+                  "src": "demo/firefly_lamp/cut3.webp",
+                  "w": 784,
+                  "h": 780,
+                  "alt": "어두운 풀잎 위에 지쳐 엎드려 눈을 감고 있는 반딧불이",
+                  "caption": "그냥 끌까…"
+                },
+                {
+                  "t": "image",
+                  "src": "demo/firefly_lamp/cut4_q.webp",
+                  "over": "demo/firefly_lamp/cut4.webp",
+                  "w": 784,
+                  "h": 780,
+                  "fx": "umbrella-tap",
+                  "handle": {
+                    "x": 50,
+                    "y": 50,
+                    "r": 22,
+                    "word": "톡!"
+                  },
+                  "done": "하나가 켜지면, 숲이 켜진다.",
+                  "sfx": "demo/firefly_lamp/sfx_reveal.mp3",
+                  "alt": "반딧불이의 빛에 이끌려 숲 전체가 수많은 반딧불이로 환하게 밝혀졌다",
+                  "caption": "4번째 칸을 톡 눌러 확인해 보세요!"
+                }
+              ]
+            }
+          ],
+          "genre": "fourcut"
         }
       ]
     },
     {
-      "id": "romance",
-      "name": "로맨스 · 드라마",
-      "icon": "💌",
-      "accent": "#FF375F",
+      "id": "emotional",
+      "name": "감성 단편",
+      "icon": "☂️",
+      "accent": "#E5675C",
       "works": [
         {
           "id": "red-umbrella-01",
@@ -400,824 +1196,7 @@
               ]
             }
           ],
-          "genre": "romance"
-        },
-        {
-          "id": "rom-hair-01",
-          "title": "그녀의 부드러운 머릿결",
-          "author": "시연작 샘플",
-          "badges": [
-            "터치 인터랙션",
-            "단편"
-          ],
-          "synopsis": "노을빛이 스며드는 조용한 창가. 말을 잃은 그녀의 머리카락 위로 다정한 손이 천천히 내려온다 — 손끝으로 머릿결을 쓸어내리면, 그녀가 눈을 감고 옅게 미소 짓는다.",
-          "cover": {
-            "from": "#F7C59F",
-            "to": "#B4526B",
-            "accent": "#FFD9C2",
-            "pattern": "bokeh",
-            "glyph": "🌇",
-            "image": "demo/romance/cut4.webp"
-          },
-          "episodes": [
-            {
-              "id": "rom-hair-01-ep1",
-              "no": 1,
-              "title": "다정한 손",
-              "kind": "animated",
-              "sub": "순정만화 4컷 · 아래로 슥 쓰다듬기",
-              "tag": "터치",
-              "palette": [
-                "#3a2230",
-                "#ffd9b8",
-                "#ff8f9c"
-              ],
-              "scenes": [
-                {
-                  "t": "title",
-                  "eyebrow": "1화 · 그녀의 부드러운 머릿결",
-                  "title": "다정한 손",
-                  "note": "순정만화 4컷 · 아래로 슥 쓰다듬기 · 고요한 원화"
-                },
-                {
-                  "t": "image",
-                  "src": "demo/romance/cut1.webp",
-                  "w": 864,
-                  "h": 1152,
-                  "alt": "노을빛 창가, 살짝 고개를 숙인 그녀와 옆에 선 주인공",
-                  "caption": "노을빛이 길게 드리운 창가. 그녀는 살짝 고개를 숙인 채, 옆에 선 그의 온기를 느낀다."
-                },
-                {
-                  "t": "image",
-                  "src": "demo/romance/cut2.webp",
-                  "over": "demo/romance/cut3.webp",
-                  "w": 864,
-                  "h": 1152,
-                  "fx": "hair-stroke",
-                  "handle": {
-                    "x": 55.0,
-                    "y": 16.0
-                  },
-                  "done": "그녀가 눈을 감고, 옅은 미소를 지었다.",
-                  "alt": "그녀의 머릿결 바로 위에 살포시 멈춘 다정한 손",
-                  "caption": "슥— 손끝이 머릿결을 쓸어내리자, 그녀의 어깨가 살며시 힘을 뺀다."
-                },
-                {
-                  "t": "image",
-                  "src": "demo/romance/cut4.webp",
-                  "w": 864,
-                  "h": 1152,
-                  "alt": "따뜻하게 마주 보는 두 사람",
-                  "quote": "그녀의 부드러운 머릿결 위에,\n다정한 손이 있어."
-                }
-              ]
-            }
-          ],
-          "genre": "romance"
-        },
-        {
-          "id": "rom-01",
-          "title": "4월의 우산",
-          "author": "데모 작가 B",
-          "badges": [
-            "애니 적용",
-            "단편"
-          ],
-          "synopsis": "벚꽃 비가 내리는 길목, 같은 우산을 한 번씩 빌려 쓰던 두 사람의 봄날.",
-          "cover": {
-            "from": "#3a1d2e",
-            "to": "#9c4d6b",
-            "accent": "#ffd1e0",
-            "pattern": "petals",
-            "glyph": "🌸"
-          },
-          "episodes": [
-            {
-              "id": "rom-01-ep1",
-              "no": 1,
-              "title": "비 오는 벚꽃길",
-              "kind": "animated",
-              "motion": "sakura",
-              "palette": [
-                "#4a2036",
-                "#ffc2d6",
-                "#ff6b9a"
-              ],
-              "scenes": [
-                {
-                  "t": "title",
-                  "eyebrow": "1화",
-                  "title": "비 오는 벚꽃길",
-                  "note": "시연용 모션 패널 · 흩날리는 꽃잎과 빗방울"
-                },
-                {
-                  "t": "motion",
-                  "motion": "sakura",
-                  "seed": 1,
-                  "h": 520,
-                  "caption": "4월의 첫 비. 벚꽃잎이 빗방울과 함께 흩날린다."
-                },
-                {
-                  "t": "speech",
-                  "speaker": "하린",
-                  "text": "우산… 하나 더 있네요. 같이 쓰실래요?",
-                  "h": 290,
-                  "art": {
-                    "from": "#3a1d2e",
-                    "to": "#7a3d55",
-                    "accent": "#ffc2d6",
-                    "pattern": "petals",
-                    "glyph": "🌸"
-                  }
-                },
-                {
-                  "t": "motion",
-                  "motion": "sakura",
-                  "seed": 2,
-                  "h": 500,
-                  "caption": "우산 아래로 두 사람의 걸음이 같은 속도로 맞춰진다."
-                },
-                {
-                  "t": "speech",
-                  "speaker": "지호",
-                  "text": "…저, 다음 주에도 여기 올 거예요.",
-                  "h": 280,
-                  "art": {
-                    "from": "#1d2a3a",
-                    "to": "#43607d",
-                    "accent": "#bfe1ff",
-                    "pattern": "bokeh",
-                    "glyph": "☔"
-                  }
-                },
-                {
-                  "t": "motion",
-                  "motion": "sakura",
-                  "seed": 3,
-                  "h": 440,
-                  "caption": "봄바람이 꽃잎을 한 번 더 흩뿌렸다."
-                }
-              ]
-            }
-          ],
-          "genre": "romance"
-        },
-        {
-          "id": "rom-02",
-          "title": "카페 302호",
-          "author": "작가 홍길동",
-          "badges": [
-            "연재중"
-          ],
-          "synopsis": "매일 같은 자리, 같은 라테를 주문하는 손님. 창밖의 302호 불빛만이 비밀을 안다.",
-          "cover": {
-            "from": "#2a1a12",
-            "to": "#7a4a2a",
-            "accent": "#ffd9a8",
-            "pattern": "bokeh",
-            "glyph": "☕"
-          },
-          "episodes": [
-            {
-              "id": "rom-02-ep1",
-              "no": 1,
-              "title": "창가 자리",
-              "kind": "placeholder"
-            },
-            {
-              "id": "rom-02-ep2",
-              "no": 2,
-              "title": "라테 위의 하트",
-              "kind": "placeholder"
-            },
-            {
-              "id": "rom-02-ep3",
-              "no": 3,
-              "title": "302호의 불빛",
-              "kind": "placeholder"
-            }
-          ],
-          "genre": "romance"
-        },
-        {
-          "id": "rom-03",
-          "title": "우리가 걸었던 밤",
-          "author": "그릴자유 샘플",
-          "badges": [
-            "단편"
-          ],
-          "synopsis": "첫차가 끊긴 밤, 두 사람은 서로의 집까지 천천히 걸어 돌아간다.",
-          "cover": {
-            "from": "#101828",
-            "to": "#2e466e",
-            "accent": "#b9d4ff",
-            "pattern": "waves",
-            "glyph": "🌙"
-          },
-          "episodes": [
-            {
-              "id": "rom-03-ep1",
-              "no": 1,
-              "title": "첫차가 끊긴 밤",
-              "kind": "placeholder"
-            }
-          ],
-          "genre": "romance"
-        },
-        {
-          "id": "rom-04",
-          "title": "첫눈 예보",
-          "author": "데모 작가 C",
-          "badges": [
-            "원고 준비"
-          ],
-          "synopsis": "일기예보에 없던 첫눈이 내리는 날의 약속. 원고를 받는 대로 이 자리에 채워집니다.",
-          "cover": {
-            "from": "#1a2433",
-            "to": "#5a7ba3",
-            "accent": "#e6f2ff",
-            "pattern": "dots",
-            "glyph": "❄️"
-          },
-          "episodes": [
-            {
-              "id": "rom-04-ep1",
-              "no": 1,
-              "title": "원고 교체 예정",
-              "kind": "placeholder"
-            }
-          ],
-          "genre": "romance"
-        }
-      ]
-    },
-    {
-      "id": "mystery",
-      "name": "미스터리 · 스릴러",
-      "icon": "👻",
-      "accent": "#AF52DE",
-      "works": [
-        {
-          "id": "mys-01",
-          "title": "사라진 13층",
-          "author": "작가 홍길동",
-          "badges": [
-            "애니 적용",
-            "연재중"
-          ],
-          "synopsis": "12층 다음은 14층인 오래된 빌딩. 비 오는 밤마다 13층의 창문 하나가 켜진다.",
-          "cover": {
-            "from": "#0b1220",
-            "to": "#2b1b45",
-            "accent": "#5ad1ff",
-            "pattern": "rain",
-            "glyph": "🏢"
-          },
-          "episodes": [
-            {
-              "id": "mys-01-ep1",
-              "no": 1,
-              "title": "13층에는 아무도 살지 않는다",
-              "kind": "animated",
-              "motion": "rain-neon",
-              "palette": [
-                "#0b1220",
-                "#5ad1ff",
-                "#ff4dd2"
-              ],
-              "scenes": [
-                {
-                  "t": "title",
-                  "eyebrow": "1화",
-                  "title": "13층에는 아무도 살지 않는다",
-                  "note": "시연용 모션 패널 · 네온 불빛과 빗줄기"
-                },
-                {
-                  "t": "motion",
-                  "motion": "rain-neon",
-                  "seed": 1,
-                  "h": 560,
-                  "caption": "비에 젖은 간판 불빛. 13층의 창문 하나만 아직 켜져 있다."
-                },
-                {
-                  "t": "speech",
-                  "speaker": "관리인",
-                  "text": "13층이요? …다들 그러다 못 본 거예요.",
-                  "h": 290,
-                  "art": {
-                    "from": "#0b1220",
-                    "to": "#20304a",
-                    "accent": "#5ad1ff",
-                    "pattern": "rain",
-                    "glyph": "🌃"
-                  }
-                },
-                {
-                  "t": "motion",
-                  "motion": "rain-neon",
-                  "seed": 2,
-                  "h": 520,
-                  "caption": "엘리베이터 버튼에 없는 숫자가 서서히 불을 밝힌다."
-                },
-                {
-                  "t": "speech",
-                  "speaker": "나",
-                  "text": "방금… 13이 켜졌어.",
-                  "h": 270,
-                  "art": {
-                    "from": "#120b1f",
-                    "to": "#2b1b45",
-                    "accent": "#b18cff",
-                    "pattern": "grid",
-                    "glyph": "🔢"
-                  }
-                },
-                {
-                  "t": "motion",
-                  "motion": "rain-neon",
-                  "seed": 3,
-                  "h": 460,
-                  "caption": "벨이 울렸다. 문은 열리지 않았다."
-                }
-              ]
-            },
-            {
-              "id": "mys-01-ep2",
-              "no": 2,
-              "title": "비 오는 밤의 벨소리",
-              "kind": "placeholder"
-            },
-            {
-              "id": "mys-01-ep3",
-              "no": 3,
-              "title": "다시 열린 엘리베이터",
-              "kind": "placeholder"
-            }
-          ],
-          "genre": "mystery"
-        },
-        {
-          "id": "mys-02",
-          "title": "심야의 신호음",
-          "author": "데모 작가 A",
-          "badges": [
-            "연재중"
-          ],
-          "synopsis": "새벽 2시 17분, 낡은 라디오에서 매일 같은 숫자가 흘러나온다.",
-          "cover": {
-            "from": "#121826",
-            "to": "#2b3a55",
-            "accent": "#8fd3ff",
-            "pattern": "grid",
-            "glyph": "📻"
-          },
-          "episodes": [
-            {
-              "id": "mys-02-ep1",
-              "no": 1,
-              "title": "2시 17분",
-              "kind": "placeholder"
-            },
-            {
-              "id": "mys-02-ep2",
-              "no": 2,
-              "title": "열세 번째 숫자",
-              "kind": "placeholder"
-            },
-            {
-              "id": "mys-02-ep3",
-              "no": 3,
-              "title": "끝나지 않은 방송",
-              "kind": "placeholder"
-            }
-          ],
-          "genre": "mystery"
-        },
-        {
-          "id": "mys-03",
-          "title": "그림자 수집가",
-          "author": "데모 작가 D",
-          "badges": [
-            "단편"
-          ],
-          "synopsis": "사람들의 그림자를 몰래 모으는 가게 주인과, 그림자를 잃어버린 소년.",
-          "cover": {
-            "from": "#14101f",
-            "to": "#3d2a5c",
-            "accent": "#c7a8ff",
-            "pattern": "bokeh",
-            "glyph": "🕯️"
-          },
-          "episodes": [
-            {
-              "id": "mys-03-ep1",
-              "no": 1,
-              "title": "그림자를 빌려드립니다",
-              "kind": "placeholder"
-            }
-          ],
-          "genre": "mystery"
-        },
-        {
-          "id": "mys-04",
-          "title": "열쇠 없는 문",
-          "author": "그릴자유 샘플",
-          "badges": [
-            "원고 준비"
-          ],
-          "synopsis": "열쇠 구멍조차 없는 문 앞에서 매일 밤 누군가 노크를 한다. 원고를 받는 대로 이 자리에 채워집니다.",
-          "cover": {
-            "from": "#0f1a1a",
-            "to": "#2f4a4a",
-            "accent": "#8ff0d0",
-            "pattern": "stripes",
-            "glyph": "🚪"
-          },
-          "episodes": [
-            {
-              "id": "mys-04-ep1",
-              "no": 1,
-              "title": "원고 교체 예정",
-              "kind": "placeholder"
-            }
-          ],
-          "genre": "mystery"
-        }
-      ]
-    },
-    {
-      "id": "comedy",
-      "name": "일상 · 개그",
-      "icon": "😂",
-      "accent": "#FF9F0A",
-      "works": [
-        {
-          "id": "com-01",
-          "title": "자취왕과 라면 요정",
-          "author": "데모 작가 B",
-          "badges": [
-            "애니 적용",
-            "연재중"
-          ],
-          "synopsis": "자취 3년 차의 공식 레시피. 냉장고 속 라면 요정이 오늘도 잔소리를 시작한다.",
-          "cover": {
-            "from": "#4a2c0a",
-            "to": "#c47a1a",
-            "accent": "#ffe08a",
-            "pattern": "burst",
-            "glyph": "🍜"
-          },
-          "episodes": [
-            {
-              "id": "com-01-ep1",
-              "no": 1,
-              "title": "라면 물 500ml의 법칙",
-              "kind": "animated",
-              "motion": "pulse-pop",
-              "palette": [
-                "#4a2c0a",
-                "#ffcf4d",
-                "#ff6b4d"
-              ],
-              "scenes": [
-                {
-                  "t": "title",
-                  "eyebrow": "1화",
-                  "title": "라면 물 500ml의 법칙",
-                  "note": "시연용 모션 패널 · 통통 튀는 코믹 연출"
-                },
-                {
-                  "t": "motion",
-                  "motion": "pulse-pop",
-                  "seed": 1,
-                  "h": 520,
-                  "caption": "자취 3년 차, 라면 물 500ml 계량컵은 이미 손안에 있다."
-                },
-                {
-                  "t": "speech",
-                  "speaker": "자취왕",
-                  "text": "오늘의 재료는… 계란 하나, 그리고 남은 김치.",
-                  "h": 280,
-                  "art": {
-                    "from": "#4a2c0a",
-                    "to": "#c47a1a",
-                    "accent": "#ffe08a",
-                    "pattern": "burst",
-                    "glyph": "🍜"
-                  }
-                },
-                {
-                  "t": "motion",
-                  "motion": "pulse-pop",
-                  "seed": 2,
-                  "h": 500,
-                  "caption": "그 순간, 냉장고 속 라면 요정이 튀어 나왔다!"
-                },
-                {
-                  "t": "speech",
-                  "speaker": "라면 요정",
-                  "text": "물 500ml! 면 4분! 그리고 그 김치는 버리지 마세요!",
-                  "h": 270,
-                  "art": {
-                    "from": "#0e3a2a",
-                    "to": "#2e7a5a",
-                    "accent": "#a8ffd9",
-                    "pattern": "dots",
-                    "glyph": "🥚"
-                  }
-                },
-                {
-                  "t": "motion",
-                  "motion": "pulse-pop",
-                  "seed": 3,
-                  "h": 440,
-                  "caption": "딩! 완벽한 한 끼의 완성."
-                }
-              ]
-            },
-            {
-              "id": "com-01-ep2",
-              "no": 2,
-              "title": "김치 냉장고 대소동",
-              "kind": "placeholder"
-            },
-            {
-              "id": "com-01-ep3",
-              "no": 3,
-              "title": "야식의 시간",
-              "kind": "placeholder"
-            }
-          ],
-          "genre": "comedy"
-        },
-        {
-          "id": "com-02",
-          "title": "알바생 만렙",
-          "author": "그릴자유 샘플",
-          "badges": [
-            "연재중"
-          ],
-          "synopsis": "편의점 알바 5년 차가 손님의 유형을 단번에 맞히는 순간들.",
-          "cover": {
-            "from": "#12241f",
-            "to": "#2f6b5a",
-            "accent": "#9bffd8",
-            "pattern": "dots",
-            "glyph": "🏪"
-          },
-          "episodes": [
-            {
-              "id": "com-02-ep1",
-              "no": 1,
-              "title": "삼각김밥의 정석",
-              "kind": "placeholder"
-            },
-            {
-              "id": "com-02-ep2",
-              "no": 2,
-              "title": "야간 근무의 전설",
-              "kind": "placeholder"
-            },
-            {
-              "id": "com-02-ep3",
-              "no": 3,
-              "title": "재고는 나의 것",
-              "kind": "placeholder"
-            }
-          ],
-          "genre": "comedy"
-        },
-        {
-          "id": "com-03",
-          "title": "옆자리 김대리",
-          "author": "작가 홍길동",
-          "badges": [
-            "단편"
-          ],
-          "synopsis": "딱히 아무 일도 없는 회사에서 가장 바쁜 옆자리의 하루.",
-          "cover": {
-            "from": "#1c2230",
-            "to": "#4a5a7a",
-            "accent": "#ffd28a",
-            "pattern": "stripes",
-            "glyph": "🗂️"
-          },
-          "episodes": [
-            {
-              "id": "com-03-ep1",
-              "no": 1,
-              "title": "월요일의 서류 정리",
-              "kind": "placeholder"
-            }
-          ],
-          "genre": "comedy"
-        },
-        {
-          "id": "com-04",
-          "title": "월요일의 저주",
-          "author": "데모 작가 C",
-          "badges": [
-            "원고 준비"
-          ],
-          "synopsis": "월요일만 되면 벌어지는 수상한 일들. 원고를 받는 대로 이 자리에 채워집니다.",
-          "cover": {
-            "from": "#241a2e",
-            "to": "#5a3d7a",
-            "accent": "#ffb3f0",
-            "pattern": "burst",
-            "glyph": "⏰"
-          },
-          "episodes": [
-            {
-              "id": "com-04-ep1",
-              "no": 1,
-              "title": "원고 교체 예정",
-              "kind": "placeholder"
-            }
-          ],
-          "genre": "comedy"
-        }
-      ]
-    },
-    {
-      "id": "scifi",
-      "name": "SF · 단편 실험작",
-      "icon": "🚀",
-      "accent": "#32ADE6",
-      "works": [
-        {
-          "id": "sfi-01",
-          "title": "별빛 항해 일지",
-          "author": "데모 작가 D",
-          "badges": [
-            "애니 적용",
-            "단편"
-          ],
-          "synopsis": "첫 워프 항로에 오른 소형 탐사선. 이름 없는 별 하나가 항해 일지에 기록된다.",
-          "cover": {
-            "from": "#06121f",
-            "to": "#163a5c",
-            "accent": "#7fd6ff",
-            "pattern": "orbit",
-            "glyph": "🚀"
-          },
-          "episodes": [
-            {
-              "id": "sfi-01-ep1",
-              "no": 1,
-              "title": "첫 항로",
-              "kind": "animated",
-              "motion": "starfield",
-              "palette": [
-                "#050a18",
-                "#7fd6ff",
-                "#b18cff"
-              ],
-              "scenes": [
-                {
-                  "t": "title",
-                  "eyebrow": "1화",
-                  "title": "첫 항로",
-                  "note": "시연용 모션 패널 · 워프 별자리와 궤도 홀로그램"
-                },
-                {
-                  "t": "motion",
-                  "motion": "starfield",
-                  "seed": 1,
-                  "h": 560,
-                  "caption": "항로 좌표 고정. 소형 탐사선이 처음으로 워프 항로에 진입한다."
-                },
-                {
-                  "t": "speech",
-                  "speaker": "항해사",
-                  "text": "첫 항로는 언제나 조용해. 별이 아직 이름을 기다리고 있으니까.",
-                  "h": 290,
-                  "art": {
-                    "from": "#06121f",
-                    "to": "#163a5c",
-                    "accent": "#7fd6ff",
-                    "pattern": "orbit",
-                    "glyph": "🚀"
-                  }
-                },
-                {
-                  "t": "motion",
-                  "motion": "starfield",
-                  "seed": 2,
-                  "h": 520,
-                  "caption": "별빛이 점선으로 길을 그리기 시작했다."
-                },
-                {
-                  "t": "speech",
-                  "speaker": "탐사선",
-                  "text": "미지의 신호가 포착되었습니다. 좌표… 지금, 우리의 위치.",
-                  "h": 270,
-                  "art": {
-                    "from": "#120b2e",
-                    "to": "#3a2a7a",
-                    "accent": "#b9a8ff",
-                    "pattern": "grid",
-                    "glyph": "📡"
-                  }
-                },
-                {
-                  "t": "motion",
-                  "motion": "starfield",
-                  "seed": 3,
-                  "h": 460,
-                  "caption": "우주의 가장자리에서, 첫 번째 이름 없는 별이 빛났다."
-                }
-              ]
-            }
-          ],
-          "genre": "scifi"
-        },
-        {
-          "id": "sfi-02",
-          "title": "안드로이드의 꿈",
-          "author": "데모 작가 A",
-          "badges": [
-            "단편"
-          ],
-          "synopsis": "해가 지면 꿈을 꾸기 시작한 가정용 안드로이드의 일주일.",
-          "cover": {
-            "from": "#0c1a24",
-            "to": "#265a6e",
-            "accent": "#8ff5e0",
-            "pattern": "grid",
-            "glyph": "🤖"
-          },
-          "episodes": [
-            {
-              "id": "sfi-02-ep1",
-              "no": 1,
-              "title": "꿈을 배운 날",
-              "kind": "placeholder"
-            }
-          ],
-          "genre": "scifi"
-        },
-        {
-          "id": "sfi-03",
-          "title": "우주 정거장의 고양이",
-          "author": "그릴자유 샘플",
-          "badges": [
-            "연재중"
-          ],
-          "synopsis": "무중력 정거장에서 가장 유명한 승무원은 바로 이 고양이다.",
-          "cover": {
-            "from": "#141a2e",
-            "to": "#3a4a8a",
-            "accent": "#c2ccff",
-            "pattern": "stars",
-            "glyph": "🐈"
-          },
-          "episodes": [
-            {
-              "id": "sfi-03-ep1",
-              "no": 1,
-              "title": "승무원 등록",
-              "kind": "placeholder"
-            },
-            {
-              "id": "sfi-03-ep2",
-              "no": 2,
-              "title": "산소 공급구 사건",
-              "kind": "placeholder"
-            },
-            {
-              "id": "sfi-03-ep3",
-              "no": 3,
-              "title": "지구로 가는 화물선",
-              "kind": "placeholder"
-            }
-          ],
-          "genre": "scifi"
-        },
-        {
-          "id": "sfi-04",
-          "title": "시간 조각상",
-          "author": "데모 작가 B",
-          "badges": [
-            "원고 준비"
-          ],
-          "synopsis": "멈춘 시계를 모아 조각상을 만드는 남자의 이야기. 원고를 받는 대로 이 자리에 채워집니다.",
-          "cover": {
-            "from": "#1a1424",
-            "to": "#4a3a6b",
-            "accent": "#d6c2ff",
-            "pattern": "waves",
-            "glyph": "⏳"
-          },
-          "episodes": [
-            {
-              "id": "sfi-04-ep1",
-              "no": 1,
-              "title": "원고 교체 예정",
-              "kind": "placeholder"
-            }
-          ],
-          "genre": "scifi"
+          "genre": "emotional"
         }
       ]
     }
