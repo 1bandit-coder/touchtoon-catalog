@@ -2,7 +2,7 @@
   "schema": 1,
   "app": "터치툰",
   "slogan": "구경꾼에서 주인공으로",
-  "updatedAt": "2026-12-29T20:26:11+09:00",
+  "updatedAt": "2026-12-29T21:00:28+09:00",
   "banner": {
     "workId": "first-flight-01",
     "eyebrow": "📖 4컷 만화 · 터치화로 체험하기",
@@ -194,7 +194,7 @@
                   },
                   "done": "딸깍. 엄마의 절약정신.",
                   "sfx": "demo/charger_off/sfx_reveal.mp3",
-                  "alt": "침대 밑 나무 바닥에 놓인 멀티탭, 빨간 전원 스위치가 꺼져 있고 충전기가 꽂혀 있다",
+                  "alt": "침대 밑 나무 바닥에 놓인 흰색 멀티탭, 빨간 전원 스위치는 꺼져 있고 충전기가 꽂혀 있다. 오른쪽 위 원형 회상 속에서 꽃무늬 셔츠를 입은 엄마가 환하게 웃으며 검지로 딸깍 누르는 시늉을 하고 있다",
                   "caption": "4번째 칸을 톡 눌러 확인해 보세요!"
                 }
               ]
@@ -249,7 +249,7 @@
                   "src": "demo/line2_jamsil/cut2.webp",
                   "w": 1000,
                   "h": 1000,
-                  "alt": "계단을 가리키며 다급하게 외치는 남자와 그 앞에서 헐레벌떡 계단을 뛰어오르는 외국인",
+                  "alt": "계단을 가리키며 다급하게 외치는 남자와 그 앞에서 헐레벌떡 계단을 뛰어오르는 외국인. 말풍선 없이 만화 의성어 '덜컹덜컹! 끼이이익—!'가 크게 적혀 있다",
                   "caption": "덜컹덜컹, 끼익! 서둘러요! 저쪽 계단 넘어요!"
                 },
                 {
@@ -520,87 +520,6 @@
                   "sfx": "demo/scariest_monster/sfx_reveal.mp3",
                   "alt": "방 안, 괴물 그림자 앞에서 두 팔을 번쩍 든 아기 고양이와 주걱을 든 아기 강아지",
                   "caption": "4번째 칸을 톡 눌러 정체를 확인해 보세요!"
-                }
-              ]
-            }
-          ],
-          "genre": "fourcut"
-        },
-        {
-          "id": "upside-down-hat-01",
-          "title": "거꾸로 쓴 모자",
-          "author": "뮤즈 · 4컷 만화 2호",
-          "badges": [
-            "터치 인터랙션",
-            "4컷",
-            "AI 음악"
-          ],
-          "synopsis": "공원에서 공을 받으려다 빨간 야구모자를 거꾸로 쓴 여자아이. 앞이 안 보여 비틀비틀, 공은 점점 더 멀리 굴러간다. 그런데 거꾸로가 아이를 살렸다!",
-          "cover": {
-            "from": "#BFE3F5",
-            "to": "#A9D07A",
-            "accent": "#FFE9B0",
-            "pattern": "bokeh",
-            "glyph": "🧢",
-            "image": "demo/upside_down_hat/cover.webp"
-          },
-          "episodes": [
-            {
-              "id": "upside-down-hat-01-ep1",
-              "no": 1,
-              "title": "거꾸로 쓴 모자",
-              "kind": "animated",
-              "sub": "4컷 만화 · 4번째 칸 톡 눌러 확인 · AI BGM",
-              "tag": "터치",
-              "palette": [
-                "#9BD3F0",
-                "#D2793B",
-                "#FFE9B0"
-              ],
-              "bgm": "demo/upside_down_hat/bgm.mp3",
-              "bgmVolume": 0.4,
-              "scenes": [
-                {
-                  "t": "image",
-                  "src": "demo/upside_down_hat/cut1.webp",
-                  "w": 800,
-                  "h": 800,
-                  "alt": "공원 잔디밭에서 빨간 야구모자가 눈까지 내려온 채 양손을 더듬는 여자아이, 옆에 알록달록 공이 굴러간다",
-                  "caption": "앞이 안 보여."
-                },
-                {
-                  "t": "image",
-                  "src": "demo/upside_down_hat/cut2.webp",
-                  "w": 800,
-                  "h": 800,
-                  "alt": "모자를 벗기려 양손으로 모자를 붙잡고 씨름하는 여자아이, 공은 더 멀리 굴러간다",
-                  "caption": "벗겨져, 제발."
-                },
-                {
-                  "t": "image",
-                  "src": "demo/upside_down_hat/cut3.webp",
-                  "w": 800,
-                  "h": 800,
-                  "alt": "모자를 벗지 못한 채 서 있는 여자아이 머리 위로 알록달록 공이 날아든다",
-                  "caption": "어? 무슨 소리?"
-                },
-                {
-                  "t": "image",
-                  "src": "demo/upside_down_hat/cut4_q.webp",
-                  "over": "demo/upside_down_hat/cut4.webp",
-                  "w": 800,
-                  "h": 800,
-                  "fx": "umbrella-tap",
-                  "handle": {
-                    "x": 50,
-                    "y": 50,
-                    "r": 22,
-                    "word": "톡!"
-                  },
-                  "done": "거꾸로가 나를 살렸다.",
-                  "sfx": "demo/upside_down_hat/sfx_reveal.mp3",
-                  "alt": "모자를 벗어 들고 환하게 웃으며 알록달록 공을 두 손으로 받아 내는 여자아이",
-                  "caption": "4번째 칸을 톡 눌러 확인해 보세요!"
                 }
               ]
             }
