@@ -2,7 +2,7 @@
   "schema": 1,
   "app": "터치툰",
   "slogan": "구경꾼에서 주인공으로",
-  "updatedAt": "2026-12-29T10:07:33+09:00",
+  "updatedAt": "2026-12-29T14:17:50+09:00",
   "banner": {
     "workId": "closed-door-01",
     "eyebrow": "📖 4컷 만화 · 터치화로 체험하기",
@@ -203,6 +203,87 @@
                   "sfx": "demo/first_flight/sfx_reveal.mp3",
                   "alt": "노을 하늘을 나는 엄마 파랑새 등에 올라탄 새끼 파랑새",
                   "caption": "4번째 칸을 톡 눌러 정체를 확인해 보세요!"
+                }
+              ]
+            }
+          ],
+          "genre": "fourcut"
+        },
+        {
+          "id": "charger-off-01",
+          "title": "충전 완료(?)",
+          "author": "뮤즈 · 4컷 만화 13호",
+          "badges": [
+            "터치 인터랙션",
+            "4컷",
+            "AI 음악"
+          ],
+          "synopsis": "밤새 충전 완료! 알람도 잘 맞춰 두고 아침에 일어났는데… 알람이 안 울렸어? 게다가 배터리 1%?! 멀쩡하던 충전기가 고장 난 걸까. 마지막 네 번째 칸을 톡 눌러 진짜 이유를 확인해 보세요!",
+          "cover": {
+            "from": "#22315C",
+            "to": "#F6C77E",
+            "accent": "#FFE9B0",
+            "pattern": "burst",
+            "glyph": "🔌",
+            "image": "demo/charger_off/cover.webp"
+          },
+          "episodes": [
+            {
+              "id": "charger-off-01-ep1",
+              "no": 1,
+              "title": "충전 완료(?)",
+              "kind": "animated",
+              "sub": "4컷 만화 · 4번째 칸 톡 눌러 확인 · AI BGM",
+              "tag": "터치",
+              "palette": [
+                "#2C3E6B",
+                "#F6C77E",
+                "#FFE9B0"
+              ],
+              "bgm": "demo/charger_off/bgm.mp3",
+              "bgmVolume": 0.4,
+              "scenes": [
+                {
+                  "t": "image",
+                  "src": "demo/charger_off/cut1.webp",
+                  "w": 1000,
+                  "h": 1000,
+                  "alt": "밤, 침대에 누워 엄지척하는 남자, 침대 옆 바닥에서 엄마가 몸을 굽혀 멀티탭을 만지고 있다",
+                  "caption": "충전 완료!"
+                },
+                {
+                  "t": "image",
+                  "src": "demo/charger_off/cut2.webp",
+                  "w": 1000,
+                  "h": 1000,
+                  "alt": "아침 햇살 드는 침실, 침대에서 벌떡 일어나 휴대폰과 자명종을 보고 놀란 남자",
+                  "caption": "알람이… 안 울렸어?"
+                },
+                {
+                  "t": "image",
+                  "src": "demo/charger_off/cut3.webp",
+                  "w": 1000,
+                  "h": 1000,
+                  "alt": "배터리 1% 표시가 뜬 휴대폰을 들고 눈이 휘둥그레진 남자",
+                  "caption": "배터리 1%? 고장났나…?!"
+                },
+                {
+                  "t": "image",
+                  "src": "demo/charger_off/cut4_q.webp",
+                  "over": "demo/charger_off/cut4.webp",
+                  "w": 1000,
+                  "h": 1000,
+                  "fx": "umbrella-tap",
+                  "handle": {
+                    "x": 50,
+                    "y": 50,
+                    "r": 22,
+                    "word": "톡!"
+                  },
+                  "done": "딸깍. 엄마의 절약정신.",
+                  "sfx": "demo/charger_off/sfx_reveal.mp3",
+                  "alt": "침대 밑 나무 바닥에 놓인 멀티탭, 빨간 전원 스위치가 꺼져 있고 충전기가 꽂혀 있다",
+                  "caption": "4번째 칸을 톡 눌러 확인해 보세요!"
                 }
               ]
             }
@@ -623,10 +704,10 @@
             "4컷",
             "AI 음악"
           ],
-          "synopsis": "서랍 속에서 짝을 잃어버린 빨간 물방울 양말. 옷가지를 다 뒤져도 짝은 없고, 혼자 축 처진다. 그러나 짝은 닮은 게 아니라, 같이 가는 것이었다.",
+          "synopsis": "출근 준비로 분주한 아침, 양말은 한 짝뿐! 세탁기까지 뒤졌지만 알람은 점점 커지고, 급한 김에 맨발을 바지에 넣는 순간… 휴, 툭. 준비는 미리미리! 마지막 네 번째 칸을 톡 눌러 확인해 보세요!",
           "cover": {
-            "from": "#FFF1DC",
-            "to": "#F1A58A",
+            "from": "#DCEAF8",
+            "to": "#EAB57C",
             "accent": "#FFE9B0",
             "pattern": "dots",
             "glyph": "🧦",
@@ -641,9 +722,9 @@
               "sub": "4컷 만화 · 4번째 칸 톡 눌러 확인 · AI BGM",
               "tag": "터치",
               "palette": [
-                "#FFF1DC",
-                "#F28B6E",
-                "#8FBFB0"
+                "#EAF2F8",
+                "#F2C14E",
+                "#2E4A7D"
               ],
               "bgm": "demo/single_sock/bgm.mp3",
               "bgmVolume": 0.4,
@@ -653,24 +734,24 @@
                   "src": "demo/single_sock/cut1.webp",
                   "w": 800,
                   "h": 800,
-                  "alt": "햇살 드는 방 서랍 위에 외로이 서 있는 빨간 물방울무늬 양말",
-                  "caption": "내 짝 어디 갔지?"
+                  "alt": "햇살 드는 침실, 파란 줄무늬 양말 한 짝만 신고 맨발을 내려다보며 머리를 긁적이는 안경 쓴 남자, 의자에 걸친 바지 밑단으로 양말 끝이 살짝 보인다",
+                  "caption": "하나 남은 양말."
                 },
                 {
                   "t": "image",
                   "src": "demo/single_sock/cut2.webp",
                   "w": 800,
                   "h": 800,
-                  "alt": "열린 서랍 끝에 걸터앉아 시무룩한 얼굴로 앉아 있는 물방울무늬 양말",
-                  "caption": "서랍을 뒤진다."
+                  "alt": "세탁기 앞에 무릎을 꿇고 세탁기 속 빨래를 뒤지며 당황한 얼굴로 땀을 흘리는 남자",
+                  "caption": "세탁기까지 뒤졌다."
                 },
                 {
                   "t": "image",
                   "src": "demo/single_sock/cut3.webp",
                   "w": 800,
                   "h": 800,
-                  "alt": "옷가지가 가득한 서랍 속을 뒤지며 파란 청바지를 들춰 보는 물방울무늬 양말",
-                  "caption": "혼자 축 처진다."
+                  "alt": "자명종이 빨갛게 날뛰는 방에서 맨발을 바지 통에 넣으며 당황한 표정을 짓는 남자, 머리 위 생각 풍선 속엔 열린 문과 운동화 그림",
+                  "caption": "그냥 갈까?"
                 },
                 {
                   "t": "image",
@@ -685,9 +766,9 @@
                     "r": 22,
                     "word": "톡!"
                   },
-                  "done": "짝은 닮은 게 아니라, 같이 가는 것.",
+                  "done": "휴… 툭. 준비는 미리미리.",
                   "sfx": "demo/single_sock/sfx_reveal.mp3",
-                  "alt": "파란 별무늬 바지를 입은 두 다리에 물방울무늬 양말과 청록 줄무늬 양말이 나란히 신겨져 환하게 웃고 있다",
+                  "alt": "나무 바닥 위, 바지 밑단에서 맨발 옆으로 파란 줄무늬 양말 한 짝이 툭 떨어지는 모습을 위에서 내려다본 장면",
                   "caption": "4번째 칸을 톡 눌러 확인해 보세요!"
                 }
               ]
