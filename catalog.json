@@ -2,22 +2,15 @@
   "schema": 1,
   "app": "터치툰",
   "slogan": "구경꾼에서 주인공으로",
-  "updatedAt": "2026-12-29T14:29:08+09:00",
+  "updatedAt": "2026-12-29T20:26:11+09:00",
   "banner": {
-    "workId": "closed-door-01",
+    "workId": "first-flight-01",
     "eyebrow": "📖 4컷 만화 · 터치화로 체험하기",
-    "title": "닫힌 문",
-    "subtitle": "닫힌 문 앞에서 하염없이 기다린 아이 — 문은 안에서 열리는 거였다. 마지막 네 번째 칸을 톡 눌러 확인해 보세요",
+    "title": "첫 비행",
+    "subtitle": "작은 파랑새의 두근두근 첫 비행 도전 — 마지막 네 번째 칸을 톡 눌러 확인해 보세요",
     "cta": "1화 바로 보기"
   },
   "banners": [
-    {
-      "workId": "closed-door-01",
-      "eyebrow": "📖 4컷 만화 · 터치화로 체험하기",
-      "title": "닫힌 문",
-      "subtitle": "닫힌 문 앞에서 하염없이 기다린 아이 — 문은 안에서 열리는 거였다. 마지막 네 번째 칸을 톡 눌러 확인해 보세요",
-      "cta": "1화 바로 보기"
-    },
     {
       "workId": "first-flight-01",
       "eyebrow": "📖 4컷 만화 · 터치화로 체험하기",
@@ -47,87 +40,6 @@
       "icon": "📖",
       "accent": "#F59E0B",
       "works": [
-        {
-          "id": "closed-door-01",
-          "title": "닫힌 문",
-          "author": "뮤즈 · 4컷 만화 8호",
-          "badges": [
-            "터치 인터랙션",
-            "4컷",
-            "AI 음악"
-          ],
-          "synopsis": "닫힌 문 앞에서 하염없이 기다리고 두드리던 아이. 문은 밖에서 두드리는 게 아니라 안에서 열리는 거였다. 마지막 네 번째 칸을 톡 눌러 확인해 보세요!",
-          "cover": {
-            "from": "#F7DDAE",
-            "to": "#8E5A2B",
-            "accent": "#FFE9B0",
-            "pattern": "rays",
-            "glyph": "🚪",
-            "image": "demo/closed_door/cover.webp"
-          },
-          "episodes": [
-            {
-              "id": "closed-door-01-ep1",
-              "no": 1,
-              "title": "닫힌 문",
-              "kind": "animated",
-              "sub": "4컷 만화 · 4번째 칸 톡 눌러 확인 · AI BGM",
-              "tag": "터치",
-              "palette": [
-                "#F2C57C",
-                "#FFE9B0",
-                "#8E5A2B"
-              ],
-              "bgm": "demo/closed_door/bgm.mp3",
-              "bgmVolume": 0.4,
-              "scenes": [
-                {
-                  "t": "image",
-                  "src": "demo/closed_door/cut1.webp",
-                  "w": 1016,
-                  "h": 1016,
-                  "alt": "닫힌 나무 문 앞에 쪼그려 앉아 무릎을 안고 웅크린 검은 단발 소녀, 문 아래로 노란 빛이 새어 나온다",
-                  "caption": "열어 줘."
-                },
-                {
-                  "t": "image",
-                  "src": "demo/closed_door/cut2.webp",
-                  "w": 1016,
-                  "h": 1016,
-                  "alt": "노란 스웨터 소녀가 닫힌 문 앞에 서서 손을 올려 조심스럽게 문을 두드린다",
-                  "caption": "더 세게 두드렸다."
-                },
-                {
-                  "t": "image",
-                  "src": "demo/closed_door/cut3.webp",
-                  "w": 1016,
-                  "h": 1016,
-                  "alt": "소녀가 문을 향해 양손으로 세게 두드린다, 문 아래로 노란 빛이 더 밝아진다",
-                  "caption": "주저앉아 등을 기댔다."
-                },
-                {
-                  "t": "image",
-                  "src": "demo/closed_door/cut4_q.webp",
-                  "over": "demo/closed_door/cut4.webp",
-                  "w": 1016,
-                  "h": 1016,
-                  "fx": "umbrella-tap",
-                  "handle": {
-                    "x": 50,
-                    "y": 50,
-                    "r": 22,
-                    "word": "톡!"
-                  },
-                  "done": "문은 안에서 열리는 거였다.",
-                  "sfx": "demo/closed_door/sfx_reveal.mp3",
-                  "alt": "문이 활짝 열리고 노란 가디건을 입은 어른이 미소 지으며 소녀에게 손을 내민다",
-                  "caption": "4번째 칸을 톡 눌러 확인해 보세요!"
-                }
-              ]
-            }
-          ],
-          "genre": "fourcut"
-        },
         {
           "id": "first-flight-01",
           "title": "첫 비행",
