@@ -2,7 +2,7 @@
   "schema": 1,
   "app": "터치툰",
   "slogan": "구경꾼에서 주인공으로",
-  "updatedAt": "2026-12-29T21:00:28+09:00",
+  "updatedAt": "2026-12-30T10:52:25+09:00",
   "banner": {
     "workId": "first-flight-01",
     "eyebrow": "📖 4컷 만화 · 터치화로 체험하기",
@@ -276,6 +276,87 @@
                   "done": "미안해요. 아는 게 아는 게 아니다.",
                   "sfx": "demo/line2_jamsil/sfx_reveal.mp3",
                   "alt": "반대편 열차 창문 너머로 땀을 뻘뻘 흘리며 손을 흔드는 외국인과 승강장에서 미안한 얼굴로 손을 흔드는 남자",
+                  "caption": "4번째 칸을 톡 눌러 확인해 보세요!"
+                }
+              ]
+            }
+          ],
+          "genre": "fourcut"
+        },
+        {
+          "id": "double-click-01",
+          "title": "더블 클릭의 비극",
+          "author": "비서 · 4컷 만화",
+          "badges": [
+            "터치 인터랙션",
+            "4컷",
+            "AI 음악"
+          ],
+          "synopsis": "출근길 꽉 찬 엘리베이터에 겨우 올라타 12층 버튼을 따다닥 눌렀다. 사람들이 하나둘 내려 이제 좀 넓네~ 하던 순간… 어?! 12층이 안 눌렸잖아?! 층 표시등은 11 → 12 → 13 → 14 → 15. 마지막 네 번째 칸을 톡 눌러 확인해 보세요!",
+          "cover": {
+            "from": "#E3E9EE",
+            "to": "#3E4A54",
+            "accent": "#FFE9B0",
+            "pattern": "dots",
+            "glyph": "🛗",
+            "image": "demo/double_click/cover.webp"
+          },
+          "episodes": [
+            {
+              "id": "double-click-01-ep1",
+              "no": 1,
+              "title": "더블 클릭의 비극",
+              "kind": "animated",
+              "sub": "4컷 만화 · 4번째 칸 톡 눌러 확인 · AI BGM",
+              "tag": "터치",
+              "palette": [
+                "#2E7D6B",
+                "#FFE9B0",
+                "#2D2824"
+              ],
+              "bgm": "demo/double_click/bgm.mp3",
+              "bgmVolume": 0.4,
+              "scenes": [
+                {
+                  "t": "image",
+                  "src": "demo/double_click/cut1.webp",
+                  "w": 1000,
+                  "h": 1000,
+                  "alt": "꽉 찬 엘리베이터 안, 사람들 사이로 손을 뻗어 12층 버튼을 누르는 셔츠 입은 남자. 왼쪽 위 원형 인셋에 12층 버튼과 '12층 · 불 꺼짐' 표시, '따다닥!' 의성어, 말풍선 '겨우 탔네, 12층!'",
+                  "caption": "겨우 탔네, 12층!"
+                },
+                {
+                  "t": "image",
+                  "src": "demo/double_click/cut2.webp",
+                  "w": 1000,
+                  "h": 1000,
+                  "alt": "사람들이 내려 텅 빈 엘리베이터 안, 휴대폰을 보며 여유롭게 서 있는 남자. 말풍선 '이제 좀 넓네~'",
+                  "caption": "이제 좀 넓네~"
+                },
+                {
+                  "t": "image",
+                  "src": "demo/double_click/cut3.webp",
+                  "w": 1000,
+                  "h": 1000,
+                  "alt": "엘리베이터 버튼 패널 앞에서 깜짝 놀란 남자. 위층 표시등에 '15', 아래 검은 띠에 '11 → 12 → 13 → 14 → 15', 말풍선 '어?! 12층 안 눌렸잖아?!'와 '휙—' 의성어",
+                  "caption": "어?! 12층 안 눌렸잖아?!"
+                },
+                {
+                  "t": "image",
+                  "src": "demo/double_click/cut4_q.webp",
+                  "over": "demo/double_click/cut4.webp",
+                  "w": 1000,
+                  "h": 1000,
+                  "fx": "umbrella-tap",
+                  "handle": {
+                    "x": 50,
+                    "y": 50,
+                    "r": 22,
+                    "word": "톡!"
+                  },
+                  "done": "급할수록 확인 필수.",
+                  "sfx": "demo/double_click/sfx_reveal.mp3",
+                  "alt": "15층 문이 열린 엘리베이터 앞, 팔짱을 끼고 서 있는 대표님과 얼굴이 새파랗게 질린 남자. 말풍선 '대… 대표님?!', '자네, 이 시간에 무슨 일인가?', '줄줄…' 의성어, 아래 자막 '급할수록 확인 필수.'",
                   "caption": "4번째 칸을 톡 눌러 확인해 보세요!"
                 }
               ]
