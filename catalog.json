@@ -2,7 +2,7 @@
   "schema": 1,
   "app": "터치툰",
   "slogan": "구경꾼에서 주인공으로",
-  "updatedAt": "2026-12-30T11:19:53+09:00",
+  "updatedAt": "2026-12-31T04:37:20+09:00",
   "banner": {
     "workId": "first-flight-01",
     "eyebrow": "🌿 우화 4컷 · 터치화로 체험하기",
@@ -697,87 +697,6 @@
           "genre": "fourcut"
         },
         {
-          "id": "little-star-path-01",
-          "title": "작은 별의 길",
-          "author": "뮤즈 · 4컷 만화 5호",
-          "badges": [
-            "터치 인터랙션",
-            "4컷",
-            "AI 음악"
-          ],
-          "synopsis": "큰 별들 옆에서 유난히 작아 보이는 아기 별. 구름이 빛을 가려 주저앉으려는 순간, 작은 빛들이 모여 밤하늘에 반짝이는 별빛 길이 된다.",
-          "cover": {
-            "from": "#1B2450",
-            "to": "#6B5FA8",
-            "accent": "#FFE08A",
-            "pattern": "stars",
-            "glyph": "⭐",
-            "image": "demo/little_star_path/cover.webp"
-          },
-          "episodes": [
-            {
-              "id": "little-star-path-01-ep1",
-              "no": 1,
-              "title": "작은 별의 길",
-              "kind": "animated",
-              "sub": "4컷 만화 · 4번째 칸 톡 눌러 확인 · AI BGM",
-              "tag": "터치",
-              "palette": [
-                "#1B2450",
-                "#FFE08A",
-                "#6B5FA8"
-              ],
-              "bgm": "demo/little_star_path/bgm.mp3",
-              "bgmVolume": 0.4,
-              "scenes": [
-                {
-                  "t": "image",
-                  "src": "demo/little_star_path/cut1.webp",
-                  "w": 800,
-                  "h": 800,
-                  "alt": "별이 총총한 밤하늘 아래, 금빛 꼬리를 그리며 언덕 위로 내려오는 작은 아기 별, 언덕엔 아이 둘이 앉아 있다",
-                  "caption": "난 너무 약해."
-                },
-                {
-                  "t": "image",
-                  "src": "demo/little_star_path/cut2.webp",
-                  "w": 800,
-                  "h": 800,
-                  "alt": "밤하늘에 외로이 떠서 시무룩한 얼굴을 한 작은 아기 별",
-                  "caption": "큰 별 옆, 더 작아 보인다."
-                },
-                {
-                  "t": "image",
-                  "src": "demo/little_star_path/cut3.webp",
-                  "w": 800,
-                  "h": 800,
-                  "alt": "커다란 금빛 별 세 개 옆에서 한없이 작아 보이는 아기 별",
-                  "caption": "구름이 빛을 가린다."
-                },
-                {
-                  "t": "image",
-                  "src": "demo/little_star_path/cut4_q.webp",
-                  "over": "demo/little_star_path/cut4.webp",
-                  "w": 800,
-                  "h": 800,
-                  "fx": "umbrella-tap",
-                  "handle": {
-                    "x": 50,
-                    "y": 50,
-                    "r": 22,
-                    "word": "톡!"
-                  },
-                  "done": "약한 빛도 모이면 길이 된다.",
-                  "sfx": "demo/little_star_path/sfx_reveal.mp3",
-                  "alt": "짙은 구름을 뚫고 수많은 작은 별과 아기 별이 손을 잡아 반짝이는 별빛 길을 이루었다",
-                  "caption": "4번째 칸을 톡 눌러 확인해 보세요!"
-                }
-              ]
-            }
-          ],
-          "genre": "fourcut"
-        },
-        {
           "id": "heavy-house-01",
           "title": "무거운 집",
           "author": "뮤즈 · 4컷 만화 7호",
@@ -1021,87 +940,6 @@
           "genre": "fourcut"
         },
         {
-          "id": "sandcastle-01",
-          "title": "모래성",
-          "author": "뮤즈 · 4컷 만화 11호",
-          "badges": [
-            "터치 인터랙션",
-            "4컷",
-            "AI 음악"
-          ],
-          "synopsis": "정성껏 쌓은 내 모래성에 파도가 밀려온다! 어어, 무너진다— 하지만 바다는 무너진 자리에 조개껍데기와 산호라는 선물을 남긴다.",
-          "cover": {
-            "from": "#CDEBF5",
-            "to": "#F7DFB5",
-            "accent": "#FFE9B0",
-            "pattern": "waves",
-            "glyph": "🏰",
-            "image": "demo/sandcastle/cover.webp"
-          },
-          "episodes": [
-            {
-              "id": "sandcastle-01-ep1",
-              "no": 1,
-              "title": "모래성",
-              "kind": "animated",
-              "sub": "4컷 만화 · 4번째 칸 톡 눌러 확인 · AI BGM",
-              "tag": "터치",
-              "palette": [
-                "#8FD3E8",
-                "#F2C57C",
-                "#FFE9B0"
-              ],
-              "bgm": "demo/sandcastle/bgm.mp3",
-              "bgmVolume": 0.4,
-              "scenes": [
-                {
-                  "t": "image",
-                  "src": "demo/sandcastle/cut1.webp",
-                  "w": 787,
-                  "h": 786,
-                  "alt": "햇살 좋은 해변, 모래성을 앞에 두고 두 팔을 번쩍 든 노란 밀짚모자 소녀",
-                  "caption": "내 성이야."
-                },
-                {
-                  "t": "image",
-                  "src": "demo/sandcastle/cut2.webp",
-                  "w": 787,
-                  "h": 786,
-                  "alt": "노란 밀짚모자 소녀가 모래성 옆에 앉아 환하게 웃고, 양동이와 삽이 놓여 있다",
-                  "caption": "파도야, 오지 마."
-                },
-                {
-                  "t": "image",
-                  "src": "demo/sandcastle/cut3.webp",
-                  "w": 787,
-                  "h": 786,
-                  "alt": "커다란 파도가 밀려오자 모래성을 향해 양손을 뻗어 막아서는 놀란 소녀",
-                  "caption": "어어… 덮는다!"
-                },
-                {
-                  "t": "image",
-                  "src": "demo/sandcastle/cut4_q.webp",
-                  "over": "demo/sandcastle/cut4.webp",
-                  "w": 787,
-                  "h": 786,
-                  "fx": "umbrella-tap",
-                  "handle": {
-                    "x": 50,
-                    "y": 50,
-                    "r": 22,
-                    "word": "톡!"
-                  },
-                  "done": "무너진 자리에도 바다는 선물을 둔다.",
-                  "sfx": "demo/sandcastle/sfx_reveal.mp3",
-                  "alt": "파도가 지나간 자리에 조개껍데기와 산호, 불가사리로 단장된 모래성을 보고 환하게 웃는 소녀",
-                  "caption": "4번째 칸을 톡 눌러 확인해 보세요!"
-                }
-              ]
-            }
-          ],
-          "genre": "fourcut"
-        },
-        {
           "id": "firefly-lamp-01",
           "title": "반딧불 전등",
           "author": "뮤즈 · 4컷 만화 12호",
@@ -1172,7 +1010,7 @@
                     "r": 22,
                     "word": "톡!"
                   },
-                  "done": "하나가 켜지면, 숲이 켜진다.",
+                  "done": "작은 하나가 모이면 숲을 밝힌다.",
                   "sfx": "demo/firefly_lamp/sfx_reveal.mp3",
                   "alt": "반딧불이의 빛에 이끌려 숲 전체가 수많은 반딧불이로 환하게 밝혀졌다",
                   "caption": "4번째 칸을 톡 눌러 확인해 보세요!"
@@ -1244,7 +1082,8 @@
                     "x": 59.0,
                     "y": 57.5,
                     "r": 12,
-                    "word": "탁!"
+                    "word": "탁!",
+                    "anim": "bounce"
                   },
                   "done": "“짜잔! 이제 안 젖어.” 촤악!",
                   "sfx": "demo/red_umbrella/sfx_umbrella_open.mp3",
