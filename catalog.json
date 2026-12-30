@@ -2,10 +2,10 @@
   "schema": 1,
   "app": "터치툰",
   "slogan": "구경꾼에서 주인공으로",
-  "updatedAt": "2026-12-30T11:17:00+09:00",
+  "updatedAt": "2026-12-30T11:17:34+09:00",
   "banner": {
     "workId": "first-flight-01",
-    "eyebrow": "📖 4컷 만화 · 터치화로 체험하기",
+    "eyebrow": "🌿 우화 4컷 · 터치화로 체험하기",
     "title": "첫 비행",
     "subtitle": "작은 파랑새의 두근두근 첫 비행 도전 — 마지막 네 번째 칸을 톡 눌러 확인해 보세요",
     "cta": "1화 바로 보기"
@@ -13,14 +13,14 @@
   "banners": [
     {
       "workId": "first-flight-01",
-      "eyebrow": "📖 4컷 만화 · 터치화로 체험하기",
+      "eyebrow": "🌿 우화 4컷 · 터치화로 체험하기",
       "title": "첫 비행",
       "subtitle": "작은 파랑새의 두근두근 첫 비행 도전 — 마지막 네 번째 칸을 톡 눌러 확인해 보세요",
       "cta": "1화 바로 보기"
     },
     {
       "workId": "snowman-spring-01",
-      "eyebrow": "📖 4컷 만화 · 감동 터치",
+      "eyebrow": "🌿 우화 4컷 · 감동 터치",
       "title": "눈사람의 봄",
       "subtitle": "봄이 오면 사라지는 눈사람 — 녹아 사라진 자리에서 진짜 봄이 피어난다. 네 번째 칸을 톡 눌러 보세요",
       "cta": "1화 바로 보기"
@@ -35,75 +35,75 @@
   ],
   "genres": [
     {
-      "id": "fourcut",
-      "name": "4컷 만화",
-      "icon": "📖",
-      "accent": "#F59E0B",
+      "id": "empathy",
+      "name": "이차장 4컷",
+      "icon": "🤣",
+      "accent": "#FF9F0A",
       "works": [
         {
-          "id": "first-flight-01",
-          "title": "첫 비행",
-          "author": "뮤즈 · 4컷 만화 1호",
+          "id": "double-click-01",
+          "title": "트리플 클릭의 비애",
+          "author": "비서 · 4컷 만화",
           "badges": [
             "터치 인터랙션",
             "4컷",
             "AI 음악"
           ],
-          "synopsis": "작은 파랑새의 두근두근 첫 비행 도전. 오늘은 꼭 날 수 있을까? 마지막 4번째 칸을 톡 눌러 확인해 보세요!",
+          "synopsis": "출근길 꽉 찬 엘리베이터에 겨우 올라타 12층 버튼을 따다닥 눌렀다. 사람들이 하나둘 내려 이제 좀 넓네~ 하던 순간… 어?! 12층이 안 눌렸잖아?! 층 표시등은 11 → 12 → 13 → 14 → 15. 마지막 네 번째 칸을 톡 눌러 확인해 보세요!",
           "cover": {
-            "from": "#9BD3F0",
-            "to": "#F6D9A8",
+            "from": "#E3E9EE",
+            "to": "#3E4A54",
             "accent": "#FFE9B0",
-            "pattern": "bokeh",
-            "glyph": "🐦",
-            "image": "demo/first_flight/cover.webp"
+            "pattern": "dots",
+            "glyph": "🛗",
+            "image": "demo/double_click/cover.webp"
           },
           "episodes": [
             {
-              "id": "first-flight-01-ep1",
+              "id": "double-click-01-ep1",
               "no": 1,
-              "title": "첫 비행",
+              "title": "트리플 클릭의 비애",
               "kind": "animated",
               "sub": "4컷 만화 · 4번째 칸 톡 눌러 확인 · AI BGM",
               "tag": "터치",
               "palette": [
-                "#7FB8DC",
+                "#2E7D6B",
                 "#FFE9B0",
-                "#F6D9A8"
+                "#2D2824"
               ],
-              "bgm": "demo/first_flight/bgm.mp3",
+              "bgm": "demo/double_click/bgm.mp3",
               "bgmVolume": 0.4,
               "scenes": [
                 {
                   "t": "image",
-                  "src": "demo/first_flight/cut1.webp",
-                  "w": 800,
-                  "h": 800,
-                  "alt": "둥지 위, 날개를 활짝 편 작은 파랑새와 지켜보는 엄마 파랑새",
-                  "caption": "오늘은 날 거야."
+                  "src": "demo/double_click/cut1.webp",
+                  "w": 1000,
+                  "h": 1000,
+                  "alt": "꽉 찬 엘리베이터 안, 사람들 사이로 손을 뻗어 12층 버튼을 누르는 셔츠 입은 남자. 왼쪽 위 원형 인셋에 12층 버튼과 '12층 · 불 꺼짐' 표시, '따다닥!' 의성어, 말풍선 '겨우 탔네, 12층!'",
+                  "caption": "겨우 탔네, 12층!"
                 },
                 {
                   "t": "image",
-                  "src": "demo/first_flight/cut2.webp",
-                  "w": 800,
-                  "h": 800,
-                  "alt": "하늘을 향해 눈을 감고 폴짝 뛰어오르는 새끼 파랑새",
-                  "caption": "눈을 감고, 폴짝."
+                  "src": "demo/double_click/cut2.webp",
+                  "w": 1000,
+                  "h": 1000,
+                  "alt": "사람들이 내려 텅 빈 엘리베이터 안, 휴대폰을 보며 여유롭게 서 있는 남자. 말풍선 '이제 좀 넓네~'",
+                  "caption": "이제 좀 넓네~"
                 },
                 {
                   "t": "image",
-                  "src": "demo/first_flight/cut3.webp",
-                  "w": 800,
-                  "h": 800,
-                  "alt": "구름 사이에서 어어어 떨어지는 파랑새, 둥지 깃털이 흩날린다",
-                  "caption": "어어어… 떨어진다!"
+                  "src": "demo/double_click/cut3.webp",
+                  "w": 1000,
+                  "h": 1000,
+                  "alt": "엘리베이터 버튼 패널 앞에서 깜짝 놀란 남자. 위층 표시등에 '15', 아래 검은 띠에 '11 → 12 → 13 → 14 → 15', 말풍선 '어?! 12층 안 눌렸잖아?!'와 '휙—' 의성어",
+                  "caption": "어?! 12층 안 눌렸잖아?!"
                 },
                 {
                   "t": "image",
-                  "src": "demo/first_flight/cut4_q.webp",
-                  "over": "demo/first_flight/cut4.webp",
-                  "w": 800,
-                  "h": 800,
+                  "src": "demo/double_click/cut4_q.webp",
+                  "over": "demo/double_click/cut4.webp",
+                  "w": 1000,
+                  "h": 1000,
                   "fx": "umbrella-tap",
                   "handle": {
                     "x": 50,
@@ -111,15 +111,15 @@
                     "r": 22,
                     "word": "톡!"
                   },
-                  "done": "첫 비행은, 엄마 등에 착륙.",
-                  "sfx": "demo/first_flight/sfx_reveal.mp3",
-                  "alt": "노을 하늘을 나는 엄마 파랑새 등에 올라탄 새끼 파랑새",
-                  "caption": "4번째 칸을 톡 눌러 정체를 확인해 보세요!"
+                  "done": "급할수록 확인 필수.",
+                  "sfx": "demo/double_click/sfx_reveal.mp3",
+                  "alt": "15층 문이 열린 엘리베이터 앞, 팔짱을 끼고 서 있는 대표님과 얼굴이 새파랗게 질린 남자. 말풍선 '대… 대표님?!', '자네 이 시간에 무슨 일인가?', '줄줄…' 의성어, 아래 자막 '급할수록 확인 필수.'",
+                  "caption": "4번째 칸을 톡 눌러 확인해 보세요!"
                 }
               ]
             }
           ],
-          "genre": "fourcut"
+          "genre": "empathy"
         },
         {
           "id": "charger-off-01",
@@ -200,7 +200,7 @@
               ]
             }
           ],
-          "genre": "fourcut"
+          "genre": "empathy"
         },
         {
           "id": "line2-jamsil-01",
@@ -281,70 +281,151 @@
               ]
             }
           ],
-          "genre": "fourcut"
+          "genre": "empathy"
         },
         {
-          "id": "double-click-01",
-          "title": "트리플 클릭의 비애",
+          "id": "single-sock-01",
+          "title": "짝 잃은 양말",
+          "author": "뮤즈 · 4컷 만화 6호",
+          "badges": [
+            "터치 인터랙션",
+            "4컷",
+            "AI 음악"
+          ],
+          "synopsis": "출근 준비로 분주한 아침, 양말은 한 짝뿐! 세탁기까지 뒤졌지만 알람은 점점 커지고, 급한 김에 맨발을 바지에 넣는 순간… 휴, 툭. 준비는 미리미리! 마지막 네 번째 칸을 톡 눌러 확인해 보세요!",
+          "cover": {
+            "from": "#DCEAF8",
+            "to": "#EAB57C",
+            "accent": "#FFE9B0",
+            "pattern": "dots",
+            "glyph": "🧦",
+            "image": "demo/single_sock/cover.webp"
+          },
+          "episodes": [
+            {
+              "id": "single-sock-01-ep1",
+              "no": 1,
+              "title": "짝 잃은 양말",
+              "kind": "animated",
+              "sub": "4컷 만화 · 4번째 칸 톡 눌러 확인 · AI BGM",
+              "tag": "터치",
+              "palette": [
+                "#EAF2F8",
+                "#F2C14E",
+                "#2E4A7D"
+              ],
+              "bgm": "demo/single_sock/bgm.mp3",
+              "bgmVolume": 0.4,
+              "scenes": [
+                {
+                  "t": "image",
+                  "src": "demo/single_sock/cut1.webp",
+                  "w": 800,
+                  "h": 800,
+                  "alt": "햇살 드는 침실, 파란 줄무늬 양말 한 짝만 신고 맨발을 내려다보며 머리를 긁적이는 안경 쓴 남자, 의자에 걸친 바지 밑단으로 양말 끝이 살짝 보인다",
+                  "caption": "하나 남은 양말."
+                },
+                {
+                  "t": "image",
+                  "src": "demo/single_sock/cut2.webp",
+                  "w": 800,
+                  "h": 800,
+                  "alt": "세탁기 앞에 무릎을 꿇고 세탁기 속 빨래를 뒤지며 당황한 얼굴로 땀을 흘리는 남자",
+                  "caption": "세탁기까지 뒤졌다."
+                },
+                {
+                  "t": "image",
+                  "src": "demo/single_sock/cut3.webp",
+                  "w": 800,
+                  "h": 800,
+                  "alt": "자명종이 빨갛게 날뛰는 방에서 맨발을 바지 통에 넣으며 당황한 표정을 짓는 남자, 머리 위 생각 풍선 속엔 열린 문과 운동화 그림",
+                  "caption": "그냥 갈까?"
+                },
+                {
+                  "t": "image",
+                  "src": "demo/single_sock/cut4_q.webp",
+                  "over": "demo/single_sock/cut4.webp",
+                  "w": 800,
+                  "h": 800,
+                  "fx": "umbrella-tap",
+                  "handle": {
+                    "x": 50,
+                    "y": 50,
+                    "r": 22,
+                    "word": "톡!"
+                  },
+                  "done": "휴… 툭. 준비는 미리미리.",
+                  "sfx": "demo/single_sock/sfx_reveal.mp3",
+                  "alt": "나무 바닥 위, 바지 밑단에서 맨발 옆으로 파란 줄무늬 양말 한 짝이 툭 떨어지는 모습을 위에서 내려다본 장면",
+                  "caption": "4번째 칸을 톡 눌러 확인해 보세요!"
+                }
+              ]
+            }
+          ],
+          "genre": "empathy"
+        },
+        {
+          "id": "scariest-monster-01",
+          "title": "세상에서 제일 무서운 괴물",
           "author": "비서 · 4컷 만화",
           "badges": [
             "터치 인터랙션",
             "4컷",
             "AI 음악"
           ],
-          "synopsis": "출근길 꽉 찬 엘리베이터에 겨우 올라타 12층 버튼을 따다닥 눌렀다. 사람들이 하나둘 내려 이제 좀 넓네~ 하던 순간… 어?! 12층이 안 눌렸잖아?! 층 표시등은 11 → 12 → 13 → 14 → 15. 마지막 네 번째 칸을 톡 눌러 확인해 보세요!",
+          "synopsis": "깜깜한 밤, 벽에 나타난 거대한 괴물 그림자! 주걱을 들고 용기 있게 다가간 아기 강아지가 마주친 정체는…?",
           "cover": {
-            "from": "#E3E9EE",
-            "to": "#3E4A54",
-            "accent": "#FFE9B0",
-            "pattern": "dots",
-            "glyph": "🛗",
-            "image": "demo/double_click/cover.webp"
+            "from": "#2E2A4D",
+            "to": "#E8B25C",
+            "accent": "#FFD98A",
+            "pattern": "stars",
+            "glyph": "🌙",
+            "image": "demo/scariest_monster/cover.webp"
           },
           "episodes": [
             {
-              "id": "double-click-01-ep1",
+              "id": "scariest-monster-01-ep1",
               "no": 1,
-              "title": "트리플 클릭의 비애",
+              "title": "세상에서 제일 무서운 괴물",
               "kind": "animated",
               "sub": "4컷 만화 · 4번째 칸 톡 눌러 확인 · AI BGM",
               "tag": "터치",
               "palette": [
-                "#2E7D6B",
-                "#FFE9B0",
-                "#2D2824"
+                "#2E2A4D",
+                "#E8B25C",
+                "#FFD98A"
               ],
-              "bgm": "demo/double_click/bgm.mp3",
+              "bgm": "demo/scariest_monster/bgm.mp3",
               "bgmVolume": 0.4,
               "scenes": [
                 {
                   "t": "image",
-                  "src": "demo/double_click/cut1.webp",
+                  "src": "demo/scariest_monster/cut1.webp",
                   "w": 1000,
                   "h": 1000,
-                  "alt": "꽉 찬 엘리베이터 안, 사람들 사이로 손을 뻗어 12층 버튼을 누르는 셔츠 입은 남자. 왼쪽 위 원형 인셋에 12층 버튼과 '12층 · 불 꺼짐' 표시, '따다닥!' 의성어, 말풍선 '겨우 탔네, 12층!'",
-                  "caption": "겨우 탔네, 12층!"
+                  "alt": "깜깜한 밤 침대에 누운 아기 강아지 옆 벽에 비친 커다란 괴물 그림자",
+                  "caption": "벽에… 커다란 괴물 그림자가!"
                 },
                 {
                   "t": "image",
-                  "src": "demo/double_click/cut2.webp",
+                  "src": "demo/scariest_monster/cut2.webp",
                   "w": 1000,
                   "h": 1000,
-                  "alt": "사람들이 내려 텅 빈 엘리베이터 안, 휴대폰을 보며 여유롭게 서 있는 남자. 말풍선 '이제 좀 넓네~'",
-                  "caption": "이제 좀 넓네~"
+                  "alt": "복도에서 주걱을 든 아기 강아지가 살금살금 걸어간다",
+                  "caption": "용기 내서 주걱 들고 살금살금…"
                 },
                 {
                   "t": "image",
-                  "src": "demo/double_click/cut3.webp",
+                  "src": "demo/scariest_monster/cut3.webp",
                   "w": 1000,
                   "h": 1000,
-                  "alt": "엘리베이터 버튼 패널 앞에서 깜짝 놀란 남자. 위층 표시등에 '15', 아래 검은 띠에 '11 → 12 → 13 → 14 → 15', 말풍선 '어?! 12층 안 눌렸잖아?!'와 '휙—' 의성어",
-                  "caption": "어?! 12층 안 눌렸잖아?!"
+                  "alt": "눈을 딱 감고 주걱을 든 아기 강아지 앞, 문 너머로 괴물 그림자가 보인다",
+                  "caption": "눈 딱 감고, 이얍—!"
                 },
                 {
                   "t": "image",
-                  "src": "demo/double_click/cut4_q.webp",
-                  "over": "demo/double_click/cut4.webp",
+                  "src": "demo/scariest_monster/cut4_q.webp",
+                  "over": "demo/scariest_monster/cut4.webp",
                   "w": 1000,
                   "h": 1000,
                   "fx": "umbrella-tap",
@@ -354,10 +435,99 @@
                     "r": 22,
                     "word": "톡!"
                   },
-                  "done": "급할수록 확인 필수.",
-                  "sfx": "demo/double_click/sfx_reveal.mp3",
-                  "alt": "15층 문이 열린 엘리베이터 앞, 팔짱을 끼고 서 있는 대표님과 얼굴이 새파랗게 질린 남자. 말풍선 '대… 대표님?!', '자네 이 시간에 무슨 일인가?', '줄줄…' 의성어, 아래 자막 '급할수록 확인 필수.'",
-                  "caption": "4번째 칸을 톡 눌러 확인해 보세요!"
+                  "done": "아기 고양이의 야밤 만세였다 ㅋ",
+                  "sfx": "demo/scariest_monster/sfx_reveal.mp3",
+                  "alt": "방 안, 괴물 그림자 앞에서 두 팔을 번쩍 든 아기 고양이와 주걱을 든 아기 강아지",
+                  "caption": "4번째 칸을 톡 눌러 정체를 확인해 보세요!"
+                }
+              ]
+            }
+          ],
+          "genre": "empathy"
+        }
+      ]
+    },
+    {
+      "id": "fourcut",
+      "name": "우화 4컷",
+      "icon": "🌿",
+      "accent": "#34C759",
+      "works": [
+        {
+          "id": "first-flight-01",
+          "title": "첫 비행",
+          "author": "뮤즈 · 4컷 만화 1호",
+          "badges": [
+            "터치 인터랙션",
+            "4컷",
+            "AI 음악"
+          ],
+          "synopsis": "작은 파랑새의 두근두근 첫 비행 도전. 오늘은 꼭 날 수 있을까? 마지막 4번째 칸을 톡 눌러 확인해 보세요!",
+          "cover": {
+            "from": "#9BD3F0",
+            "to": "#F6D9A8",
+            "accent": "#FFE9B0",
+            "pattern": "bokeh",
+            "glyph": "🐦",
+            "image": "demo/first_flight/cover.webp"
+          },
+          "episodes": [
+            {
+              "id": "first-flight-01-ep1",
+              "no": 1,
+              "title": "첫 비행",
+              "kind": "animated",
+              "sub": "4컷 만화 · 4번째 칸 톡 눌러 확인 · AI BGM",
+              "tag": "터치",
+              "palette": [
+                "#7FB8DC",
+                "#FFE9B0",
+                "#F6D9A8"
+              ],
+              "bgm": "demo/first_flight/bgm.mp3",
+              "bgmVolume": 0.4,
+              "scenes": [
+                {
+                  "t": "image",
+                  "src": "demo/first_flight/cut1.webp",
+                  "w": 800,
+                  "h": 800,
+                  "alt": "둥지 위, 날개를 활짝 편 작은 파랑새와 지켜보는 엄마 파랑새",
+                  "caption": "오늘은 날 거야."
+                },
+                {
+                  "t": "image",
+                  "src": "demo/first_flight/cut2.webp",
+                  "w": 800,
+                  "h": 800,
+                  "alt": "하늘을 향해 눈을 감고 폴짝 뛰어오르는 새끼 파랑새",
+                  "caption": "눈을 감고, 폴짝."
+                },
+                {
+                  "t": "image",
+                  "src": "demo/first_flight/cut3.webp",
+                  "w": 800,
+                  "h": 800,
+                  "alt": "구름 사이에서 어어어 떨어지는 파랑새, 둥지 깃털이 흩날린다",
+                  "caption": "어어어… 떨어진다!"
+                },
+                {
+                  "t": "image",
+                  "src": "demo/first_flight/cut4_q.webp",
+                  "over": "demo/first_flight/cut4.webp",
+                  "w": 800,
+                  "h": 800,
+                  "fx": "umbrella-tap",
+                  "handle": {
+                    "x": 50,
+                    "y": 50,
+                    "r": 22,
+                    "word": "톡!"
+                  },
+                  "done": "첫 비행은, 엄마 등에 착륙.",
+                  "sfx": "demo/first_flight/sfx_reveal.mp3",
+                  "alt": "노을 하늘을 나는 엄마 파랑새 등에 올라탄 새끼 파랑새",
+                  "caption": "4번째 칸을 톡 눌러 정체를 확인해 보세요!"
                 }
               ]
             }
@@ -527,87 +697,6 @@
           "genre": "fourcut"
         },
         {
-          "id": "scariest-monster-01",
-          "title": "세상에서 제일 무서운 괴물",
-          "author": "비서 · 4컷 만화",
-          "badges": [
-            "터치 인터랙션",
-            "4컷",
-            "AI 음악"
-          ],
-          "synopsis": "깜깜한 밤, 벽에 나타난 거대한 괴물 그림자! 주걱을 들고 용기 있게 다가간 아기 강아지가 마주친 정체는…?",
-          "cover": {
-            "from": "#2E2A4D",
-            "to": "#E8B25C",
-            "accent": "#FFD98A",
-            "pattern": "stars",
-            "glyph": "🌙",
-            "image": "demo/scariest_monster/cover.webp"
-          },
-          "episodes": [
-            {
-              "id": "scariest-monster-01-ep1",
-              "no": 1,
-              "title": "세상에서 제일 무서운 괴물",
-              "kind": "animated",
-              "sub": "4컷 만화 · 4번째 칸 톡 눌러 확인 · AI BGM",
-              "tag": "터치",
-              "palette": [
-                "#2E2A4D",
-                "#E8B25C",
-                "#FFD98A"
-              ],
-              "bgm": "demo/scariest_monster/bgm.mp3",
-              "bgmVolume": 0.4,
-              "scenes": [
-                {
-                  "t": "image",
-                  "src": "demo/scariest_monster/cut1.webp",
-                  "w": 1000,
-                  "h": 1000,
-                  "alt": "깜깜한 밤 침대에 누운 아기 강아지 옆 벽에 비친 커다란 괴물 그림자",
-                  "caption": "벽에… 커다란 괴물 그림자가!"
-                },
-                {
-                  "t": "image",
-                  "src": "demo/scariest_monster/cut2.webp",
-                  "w": 1000,
-                  "h": 1000,
-                  "alt": "복도에서 주걱을 든 아기 강아지가 살금살금 걸어간다",
-                  "caption": "용기 내서 주걱 들고 살금살금…"
-                },
-                {
-                  "t": "image",
-                  "src": "demo/scariest_monster/cut3.webp",
-                  "w": 1000,
-                  "h": 1000,
-                  "alt": "눈을 딱 감고 주걱을 든 아기 강아지 앞, 문 너머로 괴물 그림자가 보인다",
-                  "caption": "눈 딱 감고, 이얍—!"
-                },
-                {
-                  "t": "image",
-                  "src": "demo/scariest_monster/cut4_q.webp",
-                  "over": "demo/scariest_monster/cut4.webp",
-                  "w": 1000,
-                  "h": 1000,
-                  "fx": "umbrella-tap",
-                  "handle": {
-                    "x": 50,
-                    "y": 50,
-                    "r": 22,
-                    "word": "톡!"
-                  },
-                  "done": "아기 고양이의 야밤 만세였다 ㅋ",
-                  "sfx": "demo/scariest_monster/sfx_reveal.mp3",
-                  "alt": "방 안, 괴물 그림자 앞에서 두 팔을 번쩍 든 아기 고양이와 주걱을 든 아기 강아지",
-                  "caption": "4번째 칸을 톡 눌러 정체를 확인해 보세요!"
-                }
-              ]
-            }
-          ],
-          "genre": "fourcut"
-        },
-        {
           "id": "little-star-path-01",
           "title": "작은 별의 길",
           "author": "뮤즈 · 4컷 만화 5호",
@@ -681,87 +770,6 @@
                   "done": "약한 빛도 모이면 길이 된다.",
                   "sfx": "demo/little_star_path/sfx_reveal.mp3",
                   "alt": "짙은 구름을 뚫고 수많은 작은 별과 아기 별이 손을 잡아 반짝이는 별빛 길을 이루었다",
-                  "caption": "4번째 칸을 톡 눌러 확인해 보세요!"
-                }
-              ]
-            }
-          ],
-          "genre": "fourcut"
-        },
-        {
-          "id": "single-sock-01",
-          "title": "짝 잃은 양말",
-          "author": "뮤즈 · 4컷 만화 6호",
-          "badges": [
-            "터치 인터랙션",
-            "4컷",
-            "AI 음악"
-          ],
-          "synopsis": "출근 준비로 분주한 아침, 양말은 한 짝뿐! 세탁기까지 뒤졌지만 알람은 점점 커지고, 급한 김에 맨발을 바지에 넣는 순간… 휴, 툭. 준비는 미리미리! 마지막 네 번째 칸을 톡 눌러 확인해 보세요!",
-          "cover": {
-            "from": "#DCEAF8",
-            "to": "#EAB57C",
-            "accent": "#FFE9B0",
-            "pattern": "dots",
-            "glyph": "🧦",
-            "image": "demo/single_sock/cover.webp"
-          },
-          "episodes": [
-            {
-              "id": "single-sock-01-ep1",
-              "no": 1,
-              "title": "짝 잃은 양말",
-              "kind": "animated",
-              "sub": "4컷 만화 · 4번째 칸 톡 눌러 확인 · AI BGM",
-              "tag": "터치",
-              "palette": [
-                "#EAF2F8",
-                "#F2C14E",
-                "#2E4A7D"
-              ],
-              "bgm": "demo/single_sock/bgm.mp3",
-              "bgmVolume": 0.4,
-              "scenes": [
-                {
-                  "t": "image",
-                  "src": "demo/single_sock/cut1.webp",
-                  "w": 800,
-                  "h": 800,
-                  "alt": "햇살 드는 침실, 파란 줄무늬 양말 한 짝만 신고 맨발을 내려다보며 머리를 긁적이는 안경 쓴 남자, 의자에 걸친 바지 밑단으로 양말 끝이 살짝 보인다",
-                  "caption": "하나 남은 양말."
-                },
-                {
-                  "t": "image",
-                  "src": "demo/single_sock/cut2.webp",
-                  "w": 800,
-                  "h": 800,
-                  "alt": "세탁기 앞에 무릎을 꿇고 세탁기 속 빨래를 뒤지며 당황한 얼굴로 땀을 흘리는 남자",
-                  "caption": "세탁기까지 뒤졌다."
-                },
-                {
-                  "t": "image",
-                  "src": "demo/single_sock/cut3.webp",
-                  "w": 800,
-                  "h": 800,
-                  "alt": "자명종이 빨갛게 날뛰는 방에서 맨발을 바지 통에 넣으며 당황한 표정을 짓는 남자, 머리 위 생각 풍선 속엔 열린 문과 운동화 그림",
-                  "caption": "그냥 갈까?"
-                },
-                {
-                  "t": "image",
-                  "src": "demo/single_sock/cut4_q.webp",
-                  "over": "demo/single_sock/cut4.webp",
-                  "w": 800,
-                  "h": 800,
-                  "fx": "umbrella-tap",
-                  "handle": {
-                    "x": 50,
-                    "y": 50,
-                    "r": 22,
-                    "word": "톡!"
-                  },
-                  "done": "휴… 툭. 준비는 미리미리.",
-                  "sfx": "demo/single_sock/sfx_reveal.mp3",
-                  "alt": "나무 바닥 위, 바지 밑단에서 맨발 옆으로 파란 줄무늬 양말 한 짝이 툭 떨어지는 모습을 위에서 내려다본 장면",
                   "caption": "4번째 칸을 톡 눌러 확인해 보세요!"
                 }
               ]
