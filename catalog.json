@@ -2,7 +2,7 @@
   "schema": 1,
   "app": "터치툰",
   "slogan": "구경꾼에서 주인공으로",
-  "updatedAt": "2027-01-01T12:31:15+09:00",
+  "updatedAt": "2027-01-02T00:22:24+09:00",
   "banner": {
     "workId": "first-flight-01",
     "eyebrow": "🌿 우화 4컷 · 터치화로 체험하기",
@@ -691,7 +691,8 @@
               ]
             }
           ],
-          "genre": "fourcut"
+          "genre": "fourcut",
+          "preview": true
         },
         {
           "id": "snowman-spring-01",
