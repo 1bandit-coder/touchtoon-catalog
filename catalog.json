@@ -2,7 +2,7 @@
   "schema": 1,
   "app": "터치툰",
   "slogan": "구경꾼에서 주인공으로",
-  "updatedAt": "2026-12-31T04:37:20+09:00",
+  "updatedAt": "2027-01-01T12:31:15+09:00",
   "banner": {
     "workId": "first-flight-01",
     "eyebrow": "🌿 우화 4컷 · 터치화로 체험하기",
@@ -40,6 +40,84 @@
       "icon": "🤣",
       "accent": "#FF9F0A",
       "works": [
+        {
+          "id": "newyear-greeting-01",
+          "title": "새해 인사",
+          "author": "뮤즈 · 4컷 만화 15호",
+          "badges": [
+            "터치 인터랙션",
+            "4컷",
+            "AI 음악"
+          ],
+          "synopsis": "새해 자정을 앞둔 23:55, 이대리는 팀장님들께 보낼 새해 인사를 차분히 준비한다. 그런데 23:59, 갑자기 울려 댄 전화 한 통에 손가락이 엉뚱한 곳을 눌러 버렸다?! 시계는 어느새 00:00을 넘어가는데… 마지막 네 번째 칸을 톡 눌러 확인해 보세요!",
+          "cover": {
+            "from": "#F6E7C8",
+            "to": "#1B2440",
+            "accent": "#FFE9B0",
+            "pattern": "dots",
+            "glyph": "🎉",
+            "image": "demo/newyear_greeting/cover.webp"
+          },
+          "episodes": [
+            {
+              "id": "newyear-greeting-01-ep1",
+              "no": 1,
+              "title": "새해 인사",
+              "kind": "animated",
+              "sub": "4컷 만화 · 4번째 칸 톡 눌러 확인 · AI BGM",
+              "tag": "터치",
+              "palette": [
+                "#C8412B",
+                "#FFE9B0",
+                "#1B2440"
+              ],
+              "bgm": "demo/newyear_greeting/bgm.mp3",
+              "bgmVolume": 0.4,
+              "scenes": [
+                {
+                  "t": "image",
+                  "src": "demo/newyear_greeting/cut1.webp",
+                  "w": 781,
+                  "h": 667,
+                  "alt": "크리스마스 트리와 따뜻한 스탠드 불빛이 있는 밤 거실 소파에 앉아 휴대폰을 보며 상냥하게 미소 짓는 이대리. 왼쪽 위 라벨 '1컷 23:55', 말풍선 '김팀장님 수고하셨다, 다음은 박팀장님 복사 붙이고 앞에 바꾸고~~~'"
+                },
+                {
+                  "t": "image",
+                  "src": "demo/newyear_greeting/cut2.webp",
+                  "w": 781,
+                  "h": 667,
+                  "alt": "휴대폰 화면 위로 '김 팀장님' 전화 수신 배너가 튀어오르자 눈이 휘둥그레진 이대리. 놀란 손가락이 전송 버튼을 눌러 버리고, 화면에는 '박 팀장님' 방에 보내려던 새해 인사가 떠 있다. 왼쪽 위 라벨 '2컷 23:59', 의성어 '띱!'와 '툭!', 말풍선 '어? 김 팀장님 전화?! 손가락이…!'"
+                },
+                {
+                  "t": "image",
+                  "src": "demo/newyear_greeting/cut3.webp",
+                  "w": 781,
+                  "h": 634,
+                  "alt": "새해 00:01의 푸른 빛 밤 거실, 식은땀을 줄줄 흘리며 이를 악문 이대리. 휴대폰 화면 속 '1' 자리가 '뽕!' 하고 사라지고, 말풍선 '어쩌냐… 1이 사라졌어…!'"
+                },
+                {
+                  "t": "image",
+                  "src": "demo/newyear_greeting/cut4_q.webp",
+                  "over": "demo/newyear_greeting/cut4.webp",
+                  "w": 781,
+                  "h": 634,
+                  "fx": "umbrella-tap",
+                  "handle": {
+                    "x": 50,
+                    "y": 50,
+                    "r": 22,
+                    "word": "톡!"
+                  },
+                  "done": "남자가 흘리지 말아야 하는 것은 눈물만은 아니다. 오타도 포함해야지.",
+                  "sfx": "demo/newyear_greeting/sfx_reveal.mp3",
+                  "alt": "새벽 00:02의 거실, 휴대폰을 두 손으로 쥔 이대리가 눈이 동그래진 채 딱딱하게 굳어 있다. 화면에는 새해 인사 답장이 떠 있고, 그 옆에 흐릿한 '1' 자국이 남아 있다.",
+                  "caption": "4번째 칸을 톡 눌러 확인해 보세요!"
+                }
+              ]
+            }
+          ],
+          "genre": "empathy"
+        },
         {
           "id": "double-click-01",
           "title": "트리플 클릭의 비애",
